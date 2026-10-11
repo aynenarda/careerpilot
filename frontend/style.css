@@ -1,0 +1,80 @@
+/* CareerPilot - dashboard taslağının görünümü */
+
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: #222b36;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Üst çubuk: logo solda, kullanıcı menüsü sağda */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #d9dde3;
+}
+
+/* İçeriği ortalar ve genişliğini sınırlar */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.note {
+  color: #6a7483;
+}
+
+/* Yan yana dizilen kutular */
+.row {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+/* Bir seçenek kartı */
+.card {
+  flex: 1;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #d9dde3;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+/* Henüz içeriği olmayan yer tutucu alan */
+.box {
+  flex: 1;
+  padding: 40px 16px;
+  border: 2px dashed #b4bcc8;
+  border-radius: 8px;
+  color: #6a7483;
+  text-align: center;
+}
+
+.box.small {
+  flex: none;
+  padding: 6px 12px;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid #b4bcc8;
+  border-radius: 6px;
+  background: #ffffff;
+  font: inherit;
+}
+
+/* Dar ekranda kutular alt alta gelir */
+@media (max-width: 700px) {
+  .row {
+    flex-direction: column;
+  }
+}
