@@ -1,6 +1,7 @@
 import { NavLink } from 'react-router-dom'
 import {
   ChartColumn,
+  FileText,
   FlaskConical,
   History,
   LayoutDashboard,
@@ -21,6 +22,7 @@ const NAV_GROUPS = [
     id: 'prepare',
     label: 'Prepare',
     items: [
+      { to: '/cv', label: 'CV analysis', icon: FileText },
       { to: '/profile', label: 'Profile', icon: UserRound },
       { to: '/skills', label: 'Skill gaps', icon: Target },
     ],

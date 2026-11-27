@@ -1,5 +1,6 @@
 import { Route, Routes } from 'react-router-dom'
 import AppLayout from './components/layout/AppLayout.jsx'
+import CvAnalysisPage from './pages/CvAnalysisPage.jsx'
 import DashboardPage from './pages/DashboardPage.jsx'
 import HistoryPage from './pages/HistoryPage.jsx'
 import InterviewPage from './pages/InterviewPage.jsx'
@@ -15,6 +16,7 @@ function App() {
     <Routes>
       <Route element={<AppLayout />}>
         <Route index element={<DashboardPage />} />
+        <Route path="cv" element={<CvAnalysisPage />} />
         <Route path="profile" element={<ProfilePage />} />
         <Route path="skills" element={<SkillGapPage />} />
         <Route path="interview" element={<InterviewPage />} />

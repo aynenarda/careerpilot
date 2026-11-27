@@ -8,12 +8,12 @@ function ProfilePage() {
       <PageHeader
         eyebrow="Phase 1 · Profile"
         title="Profile"
-        description="Build your profile by entering your details or uploading your CV."
+        description="Build your profile step by step, even if you don't have a CV."
       />
       <EmptyState
         icon={UserRound}
         title="No profile yet"
-        description="Enter your details step by step, or upload a CV and check what was extracted from it."
+        description="Answer a few guided questions. Your CV is written using only what you enter."
       />
     </>
   )
