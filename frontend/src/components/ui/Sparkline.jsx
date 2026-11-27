@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import './Sparkline.css'
 
-const WIDTH = 168
-const HEIGHT = 48
+const WIDTH = 240
+const HEIGHT = 56
 const PADDING = 6
 const HIT_WIDTH = 24
 
@@ -67,7 +67,11 @@ function Sparkline({ label, points }) {
       </svg>
 
       {active && (
-        <div className="sparkline-tooltip" style={{ left: x(activeIndex) }} aria-hidden="true">
+        <div
+          className="sparkline-tooltip"
+          style={{ left: `${(x(activeIndex) / WIDTH) * 100}%` }}
+          aria-hidden="true"
+        >
           <strong>{active.value}</strong>
           <span>{active.label}</span>
         </div>

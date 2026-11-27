@@ -1,10 +1,13 @@
 .sparkline {
   position: relative;
-  width: fit-content;
+  width: 100%;
+  max-width: 280px;
 }
 
 .sparkline svg {
   display: block;
+  width: 100%;
+  height: auto;
   overflow: visible;
   border-radius: var(--radius-sm);
 }
@@ -19,12 +22,14 @@
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
 }
 
 .sparkline-dot {
   fill: var(--color-chart-muted);
   stroke: var(--color-surface);
   stroke-width: 2;
+  vector-effect: non-scaling-stroke;
 }
 
 .sparkline-dot.is-current {
