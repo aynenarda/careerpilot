@@ -11,6 +11,7 @@ import {
   Target,
   UserRound,
 } from 'lucide-react'
+import ThemeToggle from './ThemeToggle.jsx'
 import './Sidebar.css'
 
 const NAV_GROUPS = [
@@ -85,7 +86,10 @@ function Sidebar() {
       </nav>
 
       <div className="sidebar-footer">
-        <SidebarLink to="/privacy" label="Privacy" icon={ShieldCheck} />
+        <div className="sidebar-group">
+          <ThemeToggle />
+          <SidebarLink to="/privacy" label="Privacy" icon={ShieldCheck} />
+        </div>
         <div className="sidebar-demo">
           <FlaskConical size={16} aria-hidden="true" />
           <div>
