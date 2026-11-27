@@ -1,29 +1,22 @@
 # CareerPilot
 
-An AI-Powered Autonomous Career Guidance, Multimodal Interview and Assessment System.
+AI-assisted career guidance with a dynamic mock interview and explainable multimodal assessment.
 
-Üniversite bitirme projesi (2 kişi, ~12 hafta).
+Graduation project (CMPE 491), Istanbul Bilgi University.
 
-## Durum
+## Status
 
-Proje başlangıç aşamasında. Şu an yalnızca klasör yapısı ve araştırma notları var; çalışan bir sistem henüz yok.
+We are rebuilding the frontend from scratch based on the system design in our TÜBİTAK 2209-A proposal. The backend will be connected later.
 
-## Klasör yapısı
+## Planned structure
 
-| Klasör | İçerik |
-|--------|--------|
-| `frontend/` | Dashboard ve arayüz |
-| `backend/` | FastAPI sunucusu (henüz boş) |
-| `prototypes/` | Küçük deneme scriptleri (P1, P2, ...) |
-| `research/` | Roadmap, makale notları, karar kayıtları |
+| Folder | Content |
+|--------|---------|
+| `frontend/` | Web app (React + Vite) |
+| `backend/` | API server (not started yet) |
 
-## Kurallar
+## Principles
 
-- API anahtarları ve şifreler **asla** repoya eklenmez. `.env` dosyasında tutulur (`.gitignore` içinde).
-- Herkes kendi dalında (branch) çalışır, sonra `main` ile birleştirir.
-- Anlamadığın kodu projeye ekleme.
-
-## Önemli notlar
-
-- Sistem psikolojik durum (stres, kaygı, duygu) tespiti yapmaz; yalnızca gözlemlenebilir sunum davranışı göstergeleri üzerinden koçluk geri bildirimi verir.
-- İngilizce seviyesi resmi bir CEFR belgesi değildir; "CEFR-aligned proficiency estimate" olarak sunulur.
+- No API keys or passwords in the repo. They live in `.env`, which is ignored by git.
+- The system does not infer emotion, stress or personality. It only reports observable presentation indicators.
+- English level is shown as a CEFR-aligned estimate, not an official certificate.

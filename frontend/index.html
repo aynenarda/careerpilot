@@ -1,49 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CareerPilot - Dashboard draft</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CareerPilot: AI-assisted career guidance with a dynamic mock interview." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>CareerPilot</title>
+    <script>
+      try {
+        if (localStorage.getItem('careerpilot-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      } catch {}
+    </script>
   </head>
   <body>
-    <header class="topbar">
-      <strong>CareerPilot</strong>
-      <span class="box small">User menu</span>
-    </header>
-
-    <main class="container">
-      <h1>Dashboard</h1>
-      <p class="note">Draft layout. Buttons do not work yet.</p>
-
-      <section class="row">
-        <div class="card">
-          <h2>Analyse my CV</h2>
-          <p>Upload a CV, get an AI analysis and improvement plan.</p>
-          <button type="button">Start</button>
-        </div>
-
-        <div class="card">
-          <h2>Build my profile</h2>
-          <p>Fill in your details manually, get an AI analysis and improvement plan.</p>
-          <button type="button">Start</button>
-        </div>
-
-        <div class="card">
-          <h2>Mock interview</h2>
-          <p>Practise an interview with speech and video feedback.</p>
-          <button type="button">Start</button>
-        </div>
-      </section>
-
-      <section class="row">
-        <div class="box">Last assessment summary</div>
-        <div class="box">Skill gaps</div>
-      </section>
-
-      <section class="row">
-        <div class="box">Recommendations and improvement roadmap</div>
-      </section>
-    </main>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
