@@ -1,16 +1,24 @@
 :root {
-  --color-bg: #f6f7f9;
+  --color-bg: #f3f5f9;
   --color-surface: #ffffff;
-  --color-surface-muted: #f1f3f6;
-  --color-ink: #16233b;
-  --color-text: #3e4a5c;
-  --color-text-muted: #5b6372;
-  --color-border: #e3e6ec;
-  --color-border-strong: #cdd3dc;
+  --color-surface-muted: #f6f8fb;
+  --color-ink: #0f1b2d;
+  --color-text: #364256;
+  --color-text-muted: #5b6577;
+  --color-border: #e3e7ee;
+  --color-border-strong: #cdd4de;
+
+  --color-navy-950: #0a1320;
+  --color-navy-900: #0f1b2d;
+  --color-navy-800: #172943;
+  --color-navy-700: #22385a;
+  --color-navy-text: #b9c5d8;
+  --color-navy-muted: #8494ad;
 
   --color-accent: #2a78d6;
   --color-accent-strong: #1c5cab;
   --color-accent-soft: #e8f1fc;
+  --color-accent-on-dark: #7fb6f5;
 
   --color-success: #1e7f4e;
   --color-success-soft: #e6f4ec;
@@ -19,9 +27,15 @@
   --color-danger: #b42318;
   --color-danger-soft: #fdecea;
 
-  --radius-sm: 6px;
-  --radius: 8px;
-  --radius-lg: 12px;
+  --shadow-xs: 0 1px 2px rgb(15 27 45 / 0.05);
+  --shadow-sm: 0 1px 2px rgb(15 27 45 / 0.04), 0 2px 8px rgb(15 27 45 / 0.05);
+  --shadow-md: 0 2px 4px rgb(15 27 45 / 0.04), 0 8px 24px rgb(15 27 45 / 0.08);
+
+  --radius-sm: 8px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
 
   --space-1: 4px;
   --space-2: 8px;
@@ -30,6 +44,7 @@
   --space-5: 24px;
   --space-6: 32px;
   --space-7: 48px;
+  --space-8: 64px;
 
   --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
   --text-xs: 12px;
@@ -44,6 +59,8 @@
   color: var(--color-text);
   background: var(--color-bg);
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 *,
@@ -69,14 +86,18 @@ h4 {
 
 h1 {
   font-size: var(--text-xl);
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 h2 {
   font-size: var(--text-lg);
+  letter-spacing: -0.015em;
 }
 
 h3 {
   font-size: var(--text-md);
+  letter-spacing: -0.01em;
 }
 
 p {
@@ -85,6 +106,11 @@ p {
 
 a {
   color: var(--color-accent-strong);
+  text-underline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
 }
 
 button,
@@ -93,6 +119,15 @@ select,
 textarea {
   font: inherit;
   color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
 }
 
 :focus-visible {
