@@ -104,7 +104,7 @@
 /* Interview */
 
 .dash-interview-card {
-  border-color: #b9d3f3;
+  border-color: var(--color-accent-border);
   background: linear-gradient(180deg, var(--color-accent-soft) 0%, var(--color-surface) 70%);
   box-shadow: var(--shadow-md);
 }

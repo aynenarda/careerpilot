@@ -15,11 +15,13 @@
   --color-navy-text: #b9c5d8;
   --color-navy-muted: #8494ad;
 
-  --color-accent: #2a78d6;
-  --color-accent-strong: #1c5cab;
-  --color-accent-soft: #e8f1fc;
-  --color-accent-on-dark: #7fb6f5;
-  --color-accent-hover: #174c8f;
+  --color-accent: #0d9488;
+  --color-accent-strong: #0f766e;
+  --color-accent-soft: #eaf7f5;
+  --color-accent-border: #a7e3da;
+  --color-accent-fill: #0f766e;
+  --color-accent-hover: #115e59;
+  --color-accent-on-dark: #2dd4bf;
 
   --color-success: #1a7045;
   --color-success-soft: #e6f4ec;

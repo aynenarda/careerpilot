@@ -19,7 +19,7 @@
   margin-bottom: var(--space-3);
   border-radius: var(--radius-full);
   background: var(--color-accent-soft);
-  box-shadow: 0 0 0 8px rgb(232 241 252 / 0.5);
+  box-shadow: 0 0 0 8px color-mix(in srgb, var(--color-accent-soft) 50%, transparent);
   color: var(--color-accent-strong);
 }
 

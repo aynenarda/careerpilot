@@ -19,7 +19,7 @@
 }
 
 .button-primary {
-  background: var(--color-accent-strong);
+  background: var(--color-accent-fill);
   color: #ffffff;
 }
 

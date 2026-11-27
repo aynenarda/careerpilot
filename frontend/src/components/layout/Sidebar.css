@@ -80,7 +80,7 @@
 }
 
 .sidebar-link.is-active {
-  background: rgb(127 182 245 / 0.14);
+  background: color-mix(in srgb, var(--color-accent-on-dark) 14%, transparent);
   color: #ffffff;
 }
 
