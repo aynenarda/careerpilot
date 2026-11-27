@@ -1,9 +1,30 @@
+import { Route, Routes } from 'react-router-dom'
+import AppLayout from './components/layout/AppLayout.jsx'
+import DashboardPage from './pages/DashboardPage.jsx'
+import HistoryPage from './pages/HistoryPage.jsx'
+import InterviewPage from './pages/InterviewPage.jsx'
+import NotFoundPage from './pages/NotFoundPage.jsx'
+import PrivacyPage from './pages/PrivacyPage.jsx'
+import ProfilePage from './pages/ProfilePage.jsx'
+import ReportPage from './pages/ReportPage.jsx'
+import RoadmapPage from './pages/RoadmapPage.jsx'
+import SkillGapPage from './pages/SkillGapPage.jsx'
+
 function App() {
   return (
-    <main style={{ padding: 'var(--space-6)' }}>
-      <h1>CareerPilot</h1>
-      <p>Frontend is being rebuilt. Pages are coming soon.</p>
-    </main>
+    <Routes>
+      <Route element={<AppLayout />}>
+        <Route index element={<DashboardPage />} />
+        <Route path="profile" element={<ProfilePage />} />
+        <Route path="skills" element={<SkillGapPage />} />
+        <Route path="interview" element={<InterviewPage />} />
+        <Route path="report" element={<ReportPage />} />
+        <Route path="roadmap" element={<RoadmapPage />} />
+        <Route path="history" element={<HistoryPage />} />
+        <Route path="privacy" element={<PrivacyPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
   )
 }
 
