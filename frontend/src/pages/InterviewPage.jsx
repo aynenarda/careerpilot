@@ -1,10 +1,20 @@
+import { Mic } from 'lucide-react'
+import EmptyState from '../components/EmptyState.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 
 function InterviewPage() {
   return (
     <>
-      <PageHeader title="Interview" description="Practise with a mock interview that adapts to your answers." />
-      <section className="placeholder">Device check and the interview screen will appear here.</section>
+      <PageHeader
+        eyebrow="Phase 2 · Dynamic interview"
+        title="Interview"
+        description="Practice with a mock interview that adapts to your answers."
+      />
+      <EmptyState
+        icon={Mic}
+        title="Interview room"
+        description="You'll check your camera and microphone first, then talk with an avatar interviewer."
+      />
     </>
   )
 }
