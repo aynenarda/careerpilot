@@ -14,6 +14,7 @@ We are rebuilding the frontend from scratch based on the system design in our TÃ
 |--------|---------|
 | `frontend/` | Web app (React + Vite) |
 | `backend/` | API server (not started yet) |
+| `experiments/` | Research experiments from the proposal; each folder has its own README with method and results |
 
 ## Principles
 
