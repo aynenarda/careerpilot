@@ -1,0 +1,911 @@
+{
+ "software developer": {
+  "tr": "Yazılım geliştirici",
+  "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1",
+  "zorunlu": [
+   {
+    "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+    "ad": "debug software",
+    "alternatif": [],
+    "aciklama": "Repair computer code by analysing testing results, locating the defects causing the software to output an incorrect or unexpected result and removing these faults.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc",
+    "ad": "perform scientific research",
+    "alternatif": [
+     "carry out scientific research",
+     "conduct scientific research",
+     "engage in scientific research",
+     "performing scientific research"
+    ],
+    "aciklama": "Gain, correct or improve knowledge about phenomena by using scientific methods and techniques, based on empirical or measurable observations.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+    "ad": "engineering processes",
+    "alternatif": [],
+    "aciklama": "The systematic approach to the development and maintenance of engineering systems.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+    "ad": "computer programming",
+    "alternatif": [],
+    "aciklama": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms (e.g. object oriented programming, functional programming) and of programming languages.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532",
+    "ad": "technical drawings",
+    "alternatif": [
+     "a technical drawing",
+     "scientific drawings",
+     "mechanical drawings",
+     "technical drawing",
+     "specialised drawings"
+    ],
+    "aciklama": "Drawing software and the various symbols, perspectives, units of measurement, notation systems, visual styles and page layouts used in technical drawings.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/6a899482-8bcf-40ca-ae67-579a1cc467ab",
+    "ad": "manage engineering project",
+    "alternatif": [
+     "managing engineering project",
+     "supervise engineering project",
+     "monitor engineering project",
+     "coordinate engineering project",
+     "manage engineering projects",
+     "managing engineering projects",
+     "oversee engineering project"
+    ],
+    "aciklama": "Manage engineering project resources, budget, deadlines, and human resources, and plan schedules as well as any technical activities pertinent to the project.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+    "ad": "ICT debugging tools",
+    "alternatif": [],
+    "aciklama": "The ICT tools used to test and debug programs and software code, such as GNU Debugger (GDB), Intel Debugger (IDB), Microsoft Visual Studio Debugger, Valgrind and WinDbg.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+    "ad": "develop software prototype",
+    "alternatif": [
+     "develop software throw-away simulation",
+     "develop software mockup"
+    ],
+    "aciklama": "Create a first incomplete or preliminary version of a piece of software application to simulate some specific aspects of the final product.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/be48353d-25c7-4f86-bea9-7b9e248fbc6e",
+    "ad": "interpret technical requirements",
+    "alternatif": [
+     "interpret technical requirement",
+     "clarify technical requirements",
+     "explain technical requirements",
+     "decipher technical requirements",
+     "interpreting technical requirements",
+     "interpretation of technical requirements",
+     "solve technical requirements"
+    ],
+    "aciklama": "Analyse, understand and apply the information provided regarding technical conditions.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+    "ad": "project management",
+    "alternatif": [
+     "project management activities",
+     "management of projects",
+     "fundamentals of programme management",
+     "managing of programmes",
+     "management of programmes",
+     "principles of programme management",
+     "managing of projects",
+     "fundamentals of project management",
+     "programme management activities",
+     "programme management",
+     "principles of project management"
+    ],
+    "aciklama": "Understand project management and the activities which comprise this area. Know the variables implied in project management such as time, resources, requirements, deadlines, and responding to unexpected events.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/541561bc-510c-4a99-881c-2d8bf5a85462",
+    "ad": "use technical drawing software",
+    "alternatif": [
+     "designing with specialist software",
+     "technical drawing software usage",
+     "design creation using specialist software",
+     "using technical drawing software",
+     "use of technical drawing software",
+     "usage of technical drawing software",
+     "create designs with specialist software",
+     "design with specialist software",
+     "using of technical drawing software",
+     "design using specialist software",
+     "designing using specialist software"
+    ],
+    "aciklama": "Create technical designs and technical drawings using specialised software.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+    "ad": "integrated development environment software",
+    "alternatif": [
+     "IDE"
+    ],
+    "aciklama": "The suite of software development tools for writing programs, such as compiler, debugger, code editor, code highlights, packaged in a unified user interface, such as Visual Studio or Eclipse.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/0b0335f3-0aa1-491e-895e-81fc8774a300",
+    "ad": "develop automated migration methods",
+    "alternatif": [],
+    "aciklama": "Create automated transfer of ICT information between storage types, formats and systems to save human resources from performing the task manually.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+    "ad": "use software libraries",
+    "alternatif": [
+     "utilise software libraries"
+    ],
+    "aciklama": "Utilise collections of codes and software packages which capture frequently used routines to help programmers simplify their work.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78",
+    "ad": "engineering principles",
+    "alternatif": [
+     "engineering work principles",
+     "engineering research principles",
+     "engineering analysis principles",
+     "engineering studies principles",
+     "engineering principle",
+     "engineering fieldwork principles",
+     "engineering application principles"
+    ],
+    "aciklama": "The engineering elements like functionality, replicability, and costs in relation to the design and how they are applied in the completion of engineering projects.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+    "ad": "tools for software configuration management",
+    "alternatif": [
+     "source control",
+     "tools for software version control",
+     "software tools for version control",
+     "revision control"
+    ],
+    "aciklama": "The software programs to perform configuration identification, control, status accounting and audit, such as CVS, ClearCase, Subversion, GIT and TortoiseSVN perform this management.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
+    "ad": "define technical requirements",
+    "alternatif": [
+     "write technical specifications",
+     "gather technical requirements"
+    ],
+    "aciklama": "Specify technical properties of goods, materials, methods, processes, services, systems, software and functionalities by identifying and responding to the particular needs that are to be satisfied according to customer requirements.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+    "ad": "utilise computer-aided software engineering tools",
+    "alternatif": [],
+    "aciklama": "Use software tools (CASE) to support the development lifecycle, design and implementation of software and applications of high-quality that can be easily maintained.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+    "ad": "create flowchart diagram",
+    "alternatif": [],
+    "aciklama": "Compose a diagram that illustrates systematic progress through a procedure or system using connecting lines and a set of symbols.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/0e0c9c11-b39e-43cf-ba95-2fe646f5de64",
+    "ad": "identify customer requirements",
+    "alternatif": [],
+    "aciklama": "Apply techniques and tools, such as surveys, questionnaires, ICT applications, for eliciting, defining, analysing, documenting and maintaining user requirements from system, service or product.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+    "ad": "analyse software specifications",
+    "alternatif": [
+     "analyse software or system specifications"
+    ],
+    "aciklama": "Assess the specifications of a software product or system to be developed by identifying functional and non-functional requirements, constraints and possible sets of use cases which illustrate interactions between the software and its users.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/04dfd9fb-e0cf-40f6-96c6-9d2280c4347e",
+    "ad": "provide technical documentation",
+    "alternatif": [
+     "prepare technical documentation",
+     "document the product life cycle"
+    ],
+    "aciklama": "Prepare documentation for existing and upcoming products or services, describing their functionality and composition in such a way that it is understandable for a wide audience without technical background and compliant with defined requirements and standards. Keep documentation up to date.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+    "ad": "use software design patterns",
+    "alternatif": [
+     "use programming design patterns",
+     "utilise software design patterns"
+    ],
+    "aciklama": "Utilise reusable solutions, formalised best practices, to solve common ICT development tasks in software development and design.",
+    "tur": "beceri"
+   }
+  ]
+ },
+ "web developer": {
+  "tr": "Web geliştirici",
+  "uri": "http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d",
+  "zorunlu": [
+   {
+    "uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+    "ad": "web programming",
+    "alternatif": [
+     "markup programming"
+    ],
+    "aciklama": "The programming paradigm that is based on combining markup (which adds context and structure to text) and other web programming code, such as AJAX, javascript and PHP, in order to carry out appropriate actions and visualise the content.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21",
+    "ad": "collect customer feedback on applications",
+    "alternatif": [
+     "analyse business objectives and customer interests"
+    ],
+    "aciklama": "Gather a response and analyse data from customers to identify requests or problems in order to improve applications and overall customer satisfaction.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+    "ad": "implement front-end website design",
+    "alternatif": [],
+    "aciklama": "Develop website layout and enhance user experience based on provided design concepts.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+    "ad": "style sheet languages",
+    "alternatif": [
+     "CSS",
+     "cascading style sheets"
+    ],
+    "aciklama": "The field of computer language that conveys the presentation of structured documents such as Cascading Style Sheets (CSS). These documents have to adhere to style sheets, a set of stylistic rules such as font, color and layout.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+    "ad": "computer programming",
+    "alternatif": [],
+    "aciklama": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms (e.g. object oriented programming, functional programming) and of programming languages.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+    "ad": "tools for software configuration management",
+    "alternatif": [
+     "source control",
+     "tools for software version control",
+     "software tools for version control",
+     "revision control"
+    ],
+    "aciklama": "The software programs to perform configuration identification, control, status accounting and audit, such as CVS, ClearCase, Subversion, GIT and TortoiseSVN perform this management.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+    "ad": "debug software",
+    "alternatif": [],
+    "aciklama": "Repair computer code by analysing testing results, locating the defects causing the software to output an incorrect or unexpected result and removing these faults.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+    "ad": "translate requirement concepts into visual design",
+    "alternatif": [],
+    "aciklama": "Develop visual design from given specifications and requirements, based on the analysis of the scope and target audience. Create a visual representation of ideas such as logos, website graphics, digital games and layouts.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+    "ad": "develop software prototype",
+    "alternatif": [
+     "develop software throw-away simulation",
+     "develop software mockup"
+    ],
+    "aciklama": "Create a first incomplete or preliminary version of a piece of software application to simulate some specific aspects of the final product.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+    "ad": "ICT debugging tools",
+    "alternatif": [],
+    "aciklama": "The ICT tools used to test and debug programs and software code, such as GNU Debugger (GDB), Intel Debugger (IDB), Microsoft Visual Studio Debugger, Valgrind and WinDbg.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+    "ad": "use software design patterns",
+    "alternatif": [
+     "use programming design patterns",
+     "utilise software design patterns"
+    ],
+    "aciklama": "Utilise reusable solutions, formalised best practices, to solve common ICT development tasks in software development and design.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/e74f4f21-8d45-412c-b5c3-652e6167ee32",
+    "ad": "content development processes",
+    "alternatif": [],
+    "aciklama": "The specialised techniques used to design, write, compile, edit and organise digital content, such as text, graphics and videos for publishing purposes.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+    "ad": "integrated development environment software",
+    "alternatif": [
+     "IDE"
+    ],
+    "aciklama": "The suite of software development tools for writing programs, such as compiler, debugger, code editor, code highlights, packaged in a unified user interface, such as Visual Studio or Eclipse.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+    "ad": "World Wide Web Consortium standards",
+    "alternatif": [
+     "W3C standards"
+    ],
+    "aciklama": "The standards, technical specifications and guidelines developed by the international organisation World Wide Web Consortium (W3C) which allow the design and development of web applications.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+    "ad": "analyse software specifications",
+    "alternatif": [
+     "analyse software or system specifications"
+    ],
+    "aciklama": "Assess the specifications of a software product or system to be developed by identifying functional and non-functional requirements, constraints and possible sets of use cases which illustrate interactions between the software and its users.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+    "ad": "use markup languages",
+    "alternatif": [
+     "use HTML",
+     "use XHTML",
+     "use mark-up languages"
+    ],
+    "aciklama": "Utilise computer languages that are syntactically distinguishable from the text to add annotations to a document, specify layout and process types of documents such as HTML.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+    "ad": "use software libraries",
+    "alternatif": [
+     "utilise software libraries"
+    ],
+    "aciklama": "Utilise collections of codes and software packages which capture frequently used routines to help programmers simplify their work.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+    "ad": "interpret technical texts",
+    "alternatif": [],
+    "aciklama": "Read and understand technical texts that provide information on how to perform a task, usually explained in steps.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/04dfd9fb-e0cf-40f6-96c6-9d2280c4347e",
+    "ad": "provide technical documentation",
+    "alternatif": [
+     "prepare technical documentation",
+     "document the product life cycle"
+    ],
+    "aciklama": "Prepare documentation for existing and upcoming products or services, describing their functionality and composition in such a way that it is understandable for a wide audience without technical background and compliant with defined requirements and standards. Keep documentation up to date.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+    "ad": "create flowchart diagram",
+    "alternatif": [],
+    "aciklama": "Compose a diagram that illustrates systematic progress through a procedure or system using connecting lines and a set of symbols.",
+    "tur": "beceri"
+   }
+  ]
+ },
+ "data analyst": {
+  "tr": "Veri analisti",
+  "uri": "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2",
+  "zorunlu": [
+   {
+    "uri": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c",
+    "ad": "business intelligence",
+    "alternatif": [],
+    "aciklama": "The tools used to transform large amounts of raw data into relevant and helpful business information.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+    "ad": "implement data quality processes",
+    "alternatif": [
+     "verify data"
+    ],
+    "aciklama": "Apply quality analysis, validation and verification techniques on data to check data quality integrity.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+    "ad": "perform data mining",
+    "alternatif": [
+     "mine data",
+     "use model data"
+    ],
+    "aciklama": "Explore large datasets to reveal patterns using statistics, database systems or artificial intelligence and present the information in a comprehensible way.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f",
+    "ad": "documentation types",
+    "alternatif": [],
+    "aciklama": "The characteristics of internal and external documentation types aligned with the product life cycle and their specific content types.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+    "ad": "unstructured data",
+    "alternatif": [
+     "data analytics"
+    ],
+    "aciklama": "The information that is not arranged in a pre-defined manner or does not have a pre-defined data model and is difficult to understand and find patterns in without using techniques such as data mining.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+    "ad": "apply statistical analysis techniques",
+    "alternatif": [
+     "apply numerical analysis to data"
+    ],
+    "aciklama": "Use models (descriptive or inferential statistics) and techniques (data mining or machine learning) for statistical analysis and ICT tools to analyse data, uncover correlations and forecast trends.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+    "ad": "data mining",
+    "alternatif": [],
+    "aciklama": "The methods of artificial intelligence, machine learning, statistics and databases used to extract content from a dataset.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+    "ad": "data quality assessment",
+    "alternatif": [
+     "analyse data quality",
+     "data quality analysis"
+    ],
+    "aciklama": "The process of revealing data issues using ​quality indicators, measures and metrics in order to plan data cleansing and data enrichment strategies according to data quality criteria.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/a56dec32-05ef-45de-a256-ee6741f356db",
+    "ad": "information confidentiality",
+    "alternatif": [
+     "consumer data privacy",
+     "data confidentiality",
+     "data access control"
+    ],
+    "aciklama": "The mechanisms and regulations which allow for selective access control and guarantee that only authorised parties (people, processes, systems and devices) have access to data, the way to comply with confidential information and the risks of non-compliance.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339",
+    "ad": "information structure",
+    "alternatif": [],
+    "aciklama": "The type of infrastructure which defines the format of data: semi-structured, unstructured and structured.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+    "ad": "statistics",
+    "alternatif": [
+     "use of statistics in performance of work",
+     "data analysis",
+     "data",
+     "stats",
+     "use of data",
+     "use of data in performance of work",
+     "statistical analysis",
+     "use of statistics"
+    ],
+    "aciklama": "The study of statistical theory, methods and practices such as collection, organisation, analysis, interpretation and presentation of data. It deals with all aspects of data including the planning of data collection in terms of the design of surveys and experiments in order to forecast and plan work-related activities.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+    "ad": "establish data processes",
+    "alternatif": [
+     "implement data processes",
+     "develop data processes"
+    ],
+    "aciklama": "Use ICT tools to apply mathematical, algorithmic or other data manipulation processes in order to create information.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+    "ad": "analyse big data",
+    "alternatif": [
+     "investigate big data",
+     "test big data",
+     "analysing big data",
+     "scrutinise big data",
+     "search big data",
+     "big data analysing",
+     "big data analysis"
+    ],
+    "aciklama": "Collect and evaluate numerical data in large quantities, especially for the purpose of identifying patterns between the data.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+    "ad": "query languages",
+    "alternatif": [],
+    "aciklama": "The field of standardised computer languages for retrieval of information from a database and of documents containing the needed information.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+    "ad": "visual presentation techniques",
+    "alternatif": [
+     "visualization interface",
+     "Infoviz",
+     "information visualization",
+     "information visualisation",
+     "Infovis"
+    ],
+    "aciklama": "The visual representation and interaction techniques, such as histograms, scatter plots, surface plots, tree maps and parallel coordinate plots, that can be used to present abstract numerical and non-numerical data, in order to reinforce the human understanding of this information.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+    "ad": "normalise data",
+    "alternatif": [
+     "perform data pre-processing",
+     "prepare data"
+    ],
+    "aciklama": "Reduce data to their accurate core form (normal forms) in order to achieve such results as minimisation of dependency, elimination of redundancy, increase of consistency.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/46ec0033-3c71-415e-bcff-b065675ba2dc",
+    "ad": "integrate ICT data",
+    "alternatif": [],
+    "aciklama": "Combine data from sources to provide unified view of the set of these data.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e",
+    "ad": "handle data samples",
+    "alternatif": [],
+    "aciklama": "Collect and select a set of data from a population by a statistical or other defined procedure.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8",
+    "ad": "perform data cleansing",
+    "alternatif": [
+     "performing data cleansing",
+     "perform a data cleanse",
+     "complete data cleansing",
+     "data cleansing performance",
+     "undertake data cleansing",
+     "implement data cleansing"
+    ],
+    "aciklama": "Detect and correct corrupt records from data sets, ensure that the data become and remain structured according to guidelines.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+    "ad": "information extraction",
+    "alternatif": [],
+    "aciklama": "The techniques and methods used for eliciting and extracting information from unstructured or semi-structured digital documents and sources.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+    "ad": "collect ICT data",
+    "alternatif": [],
+    "aciklama": "Gather data by designing and applying search and sampling methods.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/54c9c155-9293-4329-8ed2-2e76e8b519d4",
+    "ad": "define data quality criteria",
+    "alternatif": [],
+    "aciklama": "Specify the criteria by which data quality is measured for business purposes, such as inconsistencies, incompleteness, usability for purpose and accuracy.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+    "ad": "resource description framework query language",
+    "alternatif": [
+     "SPARQL",
+     "RDF query language"
+    ],
+    "aciklama": "The query languages such as SPARQL which are used to retrieve and manipulate data stored in Resource Description Framework format (RDF).",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/1e77e42a-181f-4b48-8e74-201ce50ffc29",
+    "ad": "interpret current data",
+    "alternatif": [],
+    "aciklama": "Analyse data gathered from sources such as market data, scientific papers, customer requirements and questionnaires which are current and up-to-date in order to assess development and innovation in areas of expertise.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/9ff9db9d-d14b-426e-83f3-e7449af6c79f",
+    "ad": "manage data",
+    "alternatif": [
+     "administer data",
+     "manage data lifecycle",
+     "operate data quality tools",
+     "data resource management",
+     "data administration"
+    ],
+    "aciklama": "Administer all types of data resources through their lifecycle by performing data profiling, parsing, standardisation, identity resolution, cleansing, enhancement and auditing. Ensure the data is fit for purpose, using specialised ICT tools to fulfil the data quality criteria.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+    "ad": "information categorisation",
+    "alternatif": [],
+    "aciklama": "The process of classifying the information into categories and showing relationships between the data for some clearly defined purposes.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+    "ad": "data models",
+    "alternatif": [],
+    "aciklama": "The techniques and existing systems used for structuring data elements and showing relationships between them, as well as methods for interpreting the data structures and relationships.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+    "ad": "execute analytical mathematical calculations",
+    "alternatif": [],
+    "aciklama": "Apply mathematical methods and make use of calculation technologies in order to perform analyses and devise solutions to specific problems.",
+    "tur": "beceri"
+   }
+  ]
+ },
+ "ICT system administrator": {
+  "tr": "Sistem yöneticisi",
+  "uri": "http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300",
+  "zorunlu": [
+   {
+    "uri": "http://data.europa.eu/esco/skill/ca73ac82-867a-4afa-9732-834aebe896ff",
+    "ad": "ICT system user requirements",
+    "alternatif": [],
+    "aciklama": "The process intended to match user and organisation's needs with system components and services, by taking into consideration the available technologies and the techniques required to elicit and specify requirements, interrogating users to establish symptoms of problem and analysing symptoms.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/4b51e76e-9e8a-455f-a289-5b48246345c4",
+    "ad": "hardware components",
+    "alternatif": [
+     "hardware system components",
+     "types of hardware components",
+     "components of hardware",
+     "components for hardware systems",
+     "parts for hardware systems",
+     "components of hardware systems",
+     "hardware system parts",
+     "range of hardware components",
+     "typology of hardware components"
+    ],
+    "aciklama": "The essential components that make up a hardware system, such as liquid-crystal displays (LCD), camera sensors, microprocessors, memories, modems, batteries and their interconnections.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/db36f7f1-5900-45bd-9ffb-f2b19c4362ac",
+    "ad": "support ICT system users",
+    "alternatif": [
+     "provide guidance on the use",
+     "user assistance",
+     "staff support"
+    ],
+    "aciklama": "Communicate with end users, instruct them on how to progress with tasks, use ICT support tools and methods to solve problems and identify possible side effects and provide solutions.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/ed8de897-adbe-4f0e-b4d2-534953e64c72",
+    "ad": "integrate system components",
+    "alternatif": [
+     "assemble system",
+     "setup system"
+    ],
+    "aciklama": "Select and use integration techniques and tools to plan and implement integration of hardware and software modules and components in a system. Apply specific testing techniques to ensure integrity during system integration.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/9190d87f-9792-42e0-bb7f-64294a656bcd",
+    "ad": "monitor system performance",
+    "alternatif": [
+     "system logging"
+    ],
+    "aciklama": "Measure system reliability and performance before, during and after component integration and during system operation and maintenance. Select and use performance monitoring tools and techniques, such as special software.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/fc2f1d4f-a46f-471e-a618-cbd4d0496a53",
+    "ad": "implement ICT recovery system",
+    "alternatif": [
+     "recover ICT system",
+     "disaster recovery"
+    ],
+    "aciklama": "Create, manage and implement ICT system recovery plan in case of crisis in order to retrieve information and reacquire use of the system.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/ce354460-500e-4eaa-8e95-8f243fcea3db",
+    "ad": "manage system testing",
+    "alternatif": [],
+    "aciklama": "Select, perform and track testings on software or hardware to detect system defects both within the integrated system units, the inter-assemblages and the system as a whole. Organise testings such as installation testing, security testing and graphical user interface testing.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/0868eef3-2213-4572-9343-74931345a7d3",
+    "ad": "administer ICT system",
+    "alternatif": [
+     "operate system",
+     "administer system",
+     "administer network and system"
+    ],
+    "aciklama": "Handle components of ICT system by maintaining configuration, managing users, monitoring resource use, performing backups and installing hardware or software to comply with the set requirements.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/c7cc6dc5-d56b-4323-8e5c-47c4022f615f",
+    "ad": "quality assurance methodologies",
+    "alternatif": [
+     "quality assurance plans",
+     "quality assurance arrangements",
+     "quality assurance approaches",
+     "quality assurance processes",
+     "quality assurance methodology"
+    ],
+    "aciklama": "Quality assurance principles, standard requirements, and the set of processes and activities used for measuring, controlling and ensuring the quality of products and processes.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/020918ef-4b55-47c1-8430-ab7b8f6a7377",
+    "ad": "migrate existing data",
+    "alternatif": [],
+    "aciklama": "Apply migration and conversion methods for existing data, in order to transfer or convert data between formats, storage or computer systems.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/484df271-bb52-49f1-8f50-f19624bf4df2",
+    "ad": "software components libraries",
+    "alternatif": [],
+    "aciklama": "The software packages, modules, web services and resources that cover a set of related functions and the databases where these reusable components can be found.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/9707091a-323b-4240-877a-5999a19286f0",
+    "ad": "apply ICT system usage policies",
+    "alternatif": [],
+    "aciklama": "Follow written and ethical laws and policies regarding proper ICT system usage and administration.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/04dfd9fb-e0cf-40f6-96c6-9d2280c4347e",
+    "ad": "provide technical documentation",
+    "alternatif": [
+     "prepare technical documentation",
+     "document the product life cycle"
+    ],
+    "aciklama": "Prepare documentation for existing and upcoming products or services, describing their functionality and composition in such a way that it is understandable for a wide audience without technical background and compliant with defined requirements and standards. Keep documentation up to date.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/cf3e976d-2c3e-495c-a874-f9e8a66d3b48",
+    "ad": "perform backups",
+    "alternatif": [
+     "backup data",
+     "backup ICT system"
+    ],
+    "aciklama": "Implement backup procedures to backup data and systems to ensure permanent and reliable system operation. Execute data backups in order to secure information by copying and archiving to ensure integrity during system integration and after data loss occurrence.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/1e7ed56a-6d6b-422f-962e-38543d150755",
+    "ad": "manage changes in ICT system",
+    "alternatif": [
+     "ICT system upgrade"
+    ],
+    "aciklama": "Plan, realise and monitor system changes and upgrades. Maintain earlier system versions. Revert, if necessary, to a safe older system version.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/b105ec9b-0857-41d6-8d07-a83e58b73d90",
+    "ad": "ICT system programming",
+    "alternatif": [
+     "scripting",
+     "network programming",
+     "application programming",
+     "server side programming"
+    ],
+    "aciklama": "The methods and tools required to develop system software, specifications of system architectures and interfacing techniques between network and system modules and components.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/9e06bac6-6b91-48ca-8b7d-c1f48cdecd7c",
+    "ad": "solve ICT system problems",
+    "alternatif": [
+     "troubleshoot system",
+     "diagnose system problems",
+     "manage system problem"
+    ],
+    "aciklama": "Identify potential component malfunctions. Monitor, document and communicate about incidents. Deploy appropriate resources with minimal outage and deploy appropriate diagnostic tools.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/2a3a96a3-709e-4d60-81f6-d247d6933f13",
+    "ad": "manage system security",
+    "alternatif": [
+     "manage information security"
+    ],
+    "aciklama": "Analyse the critical assets of a company and identify weaknesses and vulnerabilities that lead to intrusion or attack. Apply security detection techniques. Understand cyber attack techniques and implement effective countermeasures.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/3a5231a0-8c30-48ee-b671-08e2debd4441",
+    "ad": "organisational policies",
+    "alternatif": [],
+    "aciklama": "The policies to achieve set of goals and targets regarding the development and maintenance of an organisation.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/d0c6d77e-cb25-4770-bf77-2073fc5f7523",
+    "ad": "ICT infrastructure",
+    "alternatif": [],
+    "aciklama": "The system, network, hardware and software applications and components, as well as devices and processes that are used in order to develop, test, deliver, monitor, control or support ICT services.",
+    "tur": "bilgi"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/fbbcb9ab-4b95-4e57-a756-30d08b7da7a5",
+    "ad": "maintain ICT system",
+    "alternatif": [],
+    "aciklama": "Select and apply system and network monitoring techniques. Identify and fix operational problems. Ensure that system's capabilities and efficiency match company specifications.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+    "ad": "interpret technical texts",
+    "alternatif": [],
+    "aciklama": "Read and understand technical texts that provide information on how to perform a task, usually explained in steps.",
+    "tur": "beceri"
+   },
+   {
+    "uri": "http://data.europa.eu/esco/skill/07e47d58-dd0e-4302-9e68-70a188e89065",
+    "ad": "apply system organisational policies",
+    "alternatif": [],
+    "aciklama": "Implement internal policies related to the development, internal and external usage of technological systems, such as software systems, network systems and telecommunications systems, in order to achieve a set of goals and targets regarding the efficient operations and growth of an organisation.",
+    "tur": "beceri"
+   }
+  ]
+ }
+}

@@ -1,0 +1,263 @@
+{
+  "cv_sayisi": {
+    "gelistirme": 4,
+    "test": 16
+  },
+  "karar_sayisi_test": 376,
+  "eksik_orani_test": 0.6462765957446809,
+  "tur_dagilimi_test": {
+    "acik": 32,
+    "esanlam": 59,
+    "dolayli": 42,
+    "yok": 243
+  },
+  "esikler": {
+    "MiniLM": {
+      "esik": 0.51,
+      "f1_gelistirme": 0.6083333333333334
+    },
+    "BGE": {
+      "esik": 0.7,
+      "f1_gelistirme": 0.6259946949602122
+    },
+    "Çok dilli MiniLM": {
+      "esik": 0.62,
+      "f1_gelistirme": 0.5342172224454265
+    }
+  },
+  "yontemler": [
+    {
+      "yontem": "K0 Kıyas: her şey eksik",
+      "kesinlik": 0.6462765957446809,
+      "duyarlilik": 1.0,
+      "f1": 0.7851373182552503,
+      "f1_ga": [
+        0.7441036664220054,
+        0.824093061200346
+      ],
+      "makro_f1": 0.3925686591276252,
+      "makro_ga": [
+        0.3720518332110027,
+        0.412046530600173
+      ],
+      "var_bulma": 0.0,
+      "bulunan_acik": 0.0,
+      "bulunan_esanlam": 0.0,
+      "bulunan_dolayli": 0.0,
+      "yanlis_var": 0.0,
+      "f1_software developer": 0.7567567567567568,
+      "f1_web developer": 0.7301587301587301,
+      "f1_data analyst": 0.802139037433155,
+      "f1_ICT system administrator": 0.8354430379746834
+    },
+    {
+      "yontem": "K1 Anahtar kelime",
+      "kesinlik": 0.6903409090909091,
+      "duyarlilik": 1.0,
+      "f1": 0.8168067226890755,
+      "f1_ga": [
+        0.7768006085755569,
+        0.8537012557832121
+      ],
+      "makro_f1": 0.5612696033827543,
+      "makro_ga": [
+        0.4954234429697072,
+        0.6289714719179528
+      ],
+      "var_bulma": 0.18045112781954886,
+      "bulunan_acik": 0.75,
+      "bulunan_esanlam": 0.0,
+      "bulunan_dolayli": 0.0,
+      "yanlis_var": 0.0,
+      "f1_software developer": 0.7943262411347518,
+      "f1_web developer": 0.7540983606557378,
+      "f1_data analyst": 0.8333333333333333,
+      "f1_ICT system administrator": 0.868421052631579
+    },
+    {
+      "yontem": "K2 Anahtar kelime + alternatif adlar",
+      "kesinlik": 0.7055393586005831,
+      "duyarlilik": 0.9958847736625515,
+      "f1": 0.8259385665529011,
+      "f1_ga": [
+        0.7864675974418861,
+        0.8626245610329258
+      ],
+      "makro_f1": 0.6057403676137999,
+      "makro_ga": [
+        0.5369443943651055,
+        0.6734264798195178
+      ],
+      "var_bulma": 0.24060150375939848,
+      "bulunan_acik": 1.0,
+      "bulunan_esanlam": 0.0,
+      "bulunan_dolayli": 0.0,
+      "yanlis_var": 0.00411522633744856,
+      "f1_software developer": 0.8115942028985507,
+      "f1_web developer": 0.7603305785123966,
+      "f1_data analyst": 0.8361581920903954,
+      "f1_ICT system administrator": 0.88
+    },
+    {
+      "yontem": "A MiniLM",
+      "kesinlik": 0.7440273037542662,
+      "duyarlilik": 0.897119341563786,
+      "f1": 0.8134328358208954,
+      "f1_ga": [
+        0.7671204632114109,
+        0.8566436549798324
+      ],
+      "makro_f1": 0.6752349364289663,
+      "makro_ga": [
+        0.6318198867218764,
+        0.7186514531413694
+      ],
+      "var_bulma": 0.43609022556390975,
+      "bulunan_acik": 0.78125,
+      "bulunan_esanlam": 0.3559322033898305,
+      "bulunan_dolayli": 0.2857142857142857,
+      "yanlis_var": 0.102880658436214,
+      "f1_software developer": 0.7741935483870968,
+      "f1_web developer": 0.8,
+      "f1_data analyst": 0.8263473053892216,
+      "f1_ICT system administrator": 0.8444444444444444
+    },
+    {
+      "yontem": "H MiniLM + K2",
+      "kesinlik": 0.7622377622377622,
+      "duyarlilik": 0.897119341563786,
+      "f1": 0.8241965973534972,
+      "f1_ga": [
+        0.779380008608145,
+        0.8655196265503611
+      ],
+      "makro_f1": 0.7035781193045513,
+      "makro_ga": [
+        0.652923509848305,
+        0.7513146029896361
+      ],
+      "var_bulma": 0.48872180451127817,
+      "bulunan_acik": 1.0,
+      "bulunan_esanlam": 0.3559322033898305,
+      "bulunan_dolayli": 0.2857142857142857,
+      "yanlis_var": 0.102880658436214,
+      "f1_software developer": 0.793388429752066,
+      "f1_web developer": 0.8073394495412843,
+      "f1_data analyst": 0.8363636363636363,
+      "f1_ICT system administrator": 0.8507462686567164
+    },
+    {
+      "yontem": "A BGE",
+      "kesinlik": 0.7465277777777778,
+      "duyarlilik": 0.8847736625514403,
+      "f1": 0.8097928436911488,
+      "f1_ga": [
+        0.7644628099173553,
+        0.8519927387594356
+      ],
+      "makro_f1": 0.6763896345152576,
+      "makro_ga": [
+        0.6257266939484849,
+        0.7221271951988935
+      ],
+      "var_bulma": 0.45112781954887216,
+      "bulunan_acik": 0.75,
+      "bulunan_esanlam": 0.423728813559322,
+      "bulunan_dolayli": 0.2619047619047619,
+      "yanlis_var": 0.11522633744855967,
+      "f1_software developer": 0.7999999999999999,
+      "f1_web developer": 0.8,
+      "f1_data analyst": 0.7875000000000001,
+      "f1_ICT system administrator": 0.8510638297872342
+    },
+    {
+      "yontem": "H BGE + K2",
+      "kesinlik": 0.7678571428571429,
+      "duyarlilik": 0.8847736625514403,
+      "f1": 0.8221797323135756,
+      "f1_ga": [
+        0.7773525361914331,
+        0.8640642191055042
+      ],
+      "makro_f1": 0.7080330975978358,
+      "makro_ga": [
+        0.6575273059043634,
+        0.7546295944929149
+      ],
+      "var_bulma": 0.5112781954887218,
+      "bulunan_acik": 1.0,
+      "bulunan_esanlam": 0.423728813559322,
+      "bulunan_dolayli": 0.2619047619047619,
+      "yanlis_var": 0.11522633744855967,
+      "f1_software developer": 0.8135593220338982,
+      "f1_web developer": 0.8073394495412843,
+      "f1_data analyst": 0.8025477707006369,
+      "f1_ICT system administrator": 0.8633093525179857
+    },
+    {
+      "yontem": "A Çok dilli MiniLM",
+      "kesinlik": 0.7006172839506173,
+      "duyarlilik": 0.934156378600823,
+      "f1": 0.800705467372134,
+      "f1_ga": [
+        0.7538432835820894,
+        0.8408739812134879
+      ],
+      "makro_f1": 0.5949473282806617,
+      "makro_ga": [
+        0.5389729163608681,
+        0.644111494897191
+      ],
+      "var_bulma": 0.2706766917293233,
+      "bulunan_acik": 0.75,
+      "bulunan_esanlam": 0.11864406779661017,
+      "bulunan_dolayli": 0.11904761904761904,
+      "yanlis_var": 0.06584362139917696,
+      "f1_software developer": 0.746268656716418,
+      "f1_web developer": 0.7863247863247863,
+      "f1_data analyst": 0.8139534883720931,
+      "f1_ICT system administrator": 0.8472222222222222
+    },
+    {
+      "yontem": "H Çok dilli MiniLM + K2",
+      "kesinlik": 0.7183544303797469,
+      "duyarlilik": 0.934156378600823,
+      "f1": 0.8121645796064401,
+      "f1_ga": [
+        0.7671195174060575,
+        0.8532883642495784
+      ],
+      "makro_f1": 0.634061564414619,
+      "makro_ga": [
+        0.5740828524992911,
+        0.6884497295960725
+      ],
+      "var_bulma": 0.3308270676691729,
+      "bulunan_acik": 1.0,
+      "bulunan_esanlam": 0.11864406779661017,
+      "bulunan_dolayli": 0.11904761904761904,
+      "yanlis_var": 0.06584362139917696,
+      "f1_software developer": 0.7692307692307693,
+      "f1_web developer": 0.7931034482758621,
+      "f1_data analyst": 0.8187134502923976,
+      "f1_ICT system administrator": 0.8591549295774648
+    }
+  ],
+  "belirsiz_bant": {
+    "MiniLM": {
+      "oran": 0.1675531914893617,
+      "bant_disi_f1": 0.8399168399168399,
+      "bant_ici_dogruluk": 0.6349206349206349
+    },
+    "BGE": {
+      "oran": 0.43882978723404253,
+      "bant_disi_f1": 0.8869565217391305,
+      "bant_ici_dogruluk": 0.6242424242424243
+    },
+    "Çok dilli MiniLM": {
+      "oran": 0.14361702127659576,
+      "bant_disi_f1": 0.8196078431372549,
+      "bant_ici_dogruluk": 0.6111111111111112
+    }
+  }
+}
