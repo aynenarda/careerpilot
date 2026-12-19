@@ -1,0 +1,186 @@
+{
+  "secilen_ayarlar": {
+    "Varsayılan (Deney 1b)": {
+      "sessizlik_db": -25,
+      "min_cukur_db": 2.0,
+      "pencere_sn": 0.064,
+      "seslilik_esigi": 0.45
+    },
+    "Hece hedefli ayar": {
+      "sessizlik_db": -15,
+      "min_cukur_db": 3.0,
+      "pencere_sn": 0.024,
+      "seslilik_esigi": 0.25
+    },
+    "Akıcılık hedefli ayar": {
+      "sessizlik_db": -15,
+      "min_cukur_db": 2.0,
+      "pencere_sn": 0.024,
+      "seslilik_esigi": 0.25
+    }
+  },
+  "egitim_skorlari": {
+    "Varsayılan (Deney 1b)": {
+      "sessizlik_db": -25,
+      "min_cukur_db": 2.0,
+      "pencere_sn": 0.064,
+      "seslilik_esigi": 0.45,
+      "rho_ref_hiz": 0.780400833193888,
+      "rho_akicilik": 0.6145931517713003,
+      "mutlak_yuzde_hata": 0.26117944522797465,
+      "ort_oran": 1.167734840486311
+    },
+    "Hece hedefli ayar": {
+      "sessizlik_db": -15,
+      "min_cukur_db": 3.0,
+      "pencere_sn": 0.024,
+      "seslilik_esigi": 0.25,
+      "rho_ref_hiz": 0.8189290588248949,
+      "rho_akicilik": 0.7396902791897918,
+      "mutlak_yuzde_hata": 0.48426910279263224,
+      "ort_oran": 1.4754607333842629
+    },
+    "Akıcılık hedefli ayar": {
+      "sessizlik_db": -15,
+      "min_cukur_db": 2.0,
+      "pencere_sn": 0.024,
+      "seslilik_esigi": 0.25,
+      "rho_ref_hiz": 0.7994296155931023,
+      "rho_akicilik": 0.7397824529219473,
+      "mutlak_yuzde_hata": 0.7510361540420363,
+      "ort_oran": 1.7490123445182268
+    }
+  },
+  "test": [
+    {
+      "olcut": "Varsayılan (Deney 1b)",
+      "rho": 0.508362946044279,
+      "ga": [
+        0.347068496037779,
+        0.6506395492262291
+      ],
+      "rho_birlesik": 0.5355999495418031,
+      "ga_birlesik": [
+        0.37168925113368284,
+        0.6737042617902498
+      ],
+      "hece_hatasi": 0.20394441322566323,
+      "rho_gercek_hiz": 0.7050928945068832
+    },
+    {
+      "olcut": "Hece hedefli ayar",
+      "rho": 0.6056347509174076,
+      "ga": [
+        0.46945140133947666,
+        0.713101015421516
+      ],
+      "rho_birlesik": 0.6163604512395834,
+      "ga_birlesik": [
+        0.4781112046577916,
+        0.7281162736561988
+      ],
+      "hece_hatasi": 0.35818866203241206,
+      "rho_gercek_hiz": 0.6583638380912789
+    },
+    {
+      "olcut": "Akıcılık hedefli ayar",
+      "rho": 0.5836262367779292,
+      "ga": [
+        0.44480582875339325,
+        0.698132353067971
+      ],
+      "rho_birlesik": 0.6002941104776276,
+      "ga_birlesik": [
+        0.4583897385636418,
+        0.7200686540553491
+      ],
+      "hece_hatasi": 0.5220878184315684,
+      "rho_gercek_hiz": 0.6302441099270116
+    },
+    {
+      "olcut": "Gerçek hece hızı (CMU, tavan)",
+      "rho": 0.7363062105430006,
+      "ga": [
+        0.6116210750250483,
+        0.8225884055228395
+      ],
+      "rho_birlesik": 0.7223930473766687,
+      "ga_birlesik": [
+        0.5987194041236379,
+        0.8114128873794573
+      ],
+      "hece_hatasi": 0.0,
+      "rho_gercek_hiz": 1.0
+    },
+    {
+      "olcut": "Whisper small kelime hızı",
+      "rho": 0.6861885062913777,
+      "ga": [
+        0.5447068751086418,
+        0.786749068042512
+      ],
+      "rho_birlesik": 0.6767045467513825,
+      "ga_birlesik": [
+        0.5410329471939201,
+        0.7773886609941645
+      ],
+      "hece_hatasi": null,
+      "rho_gercek_hiz": null
+    },
+    {
+      "olcut": "Whisper base kelime hızı",
+      "rho": 0.6737854101025337,
+      "ga": [
+        0.5342001231394039,
+        0.7783822084843028
+      ],
+      "rho_birlesik": 0.6639027298025783,
+      "ga_birlesik": [
+        0.5268879270608078,
+        0.7693021237589313
+      ],
+      "hece_hatasi": null,
+      "rho_gercek_hiz": null
+    }
+  ],
+  "farklar": {
+    "Hece hedefli − Varsayılan (Deney 1b)": {
+      "fark": 0.09727180487312859,
+      "ga": [
+        0.018171772581018777,
+        0.17568147679307544
+      ]
+    },
+    "Hece hedefli − Whisper small kelime hızı": {
+      "fark": -0.08055375537397014,
+      "ga": [
+        -0.1576285155921223,
+        -0.0050816464297313325
+      ]
+    },
+    "Hece hedefli − Akıcılık hedefli ayar": {
+      "fark": 0.022008514139478352,
+      "ga": [
+        -0.011606289219721875,
+        0.053303554169660546
+      ]
+    }
+  },
+  "bant_asiri_sayim": {
+    "3–5": {
+      "varsayilan": 1.4371420849681718,
+      "ayarli": 1.6908820044689608,
+      "n": 46
+    },
+    "6–7": {
+      "varsayilan": 1.228476223551981,
+      "ayarli": 1.4297086331177242,
+      "n": 99
+    },
+    "8–10": {
+      "varsayilan": 0.951661900191312,
+      "ayarli": 1.228472910531734,
+      "n": 255
+    }
+  }
+}
