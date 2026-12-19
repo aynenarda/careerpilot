@@ -1,0 +1,471 @@
+cv,rol,kume,oge,gercek,skor_MiniLM,skor_BGE,skor_Çok dilli MiniLM,K0 Kıyas: her şey eksik,K1 Anahtar kelime,K2 Anahtar kelime + alternatif adlar,A MiniLM,H MiniLM + K2,A BGE,H BGE + K2,A Çok dilli MiniLM,H Çok dilli MiniLM + K2
+SD1,software developer,gelistirme,debug software,esanlam,0.4,0.638,0.429,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,perform scientific research,yok,0.374,0.605,0.516,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,engineering processes,yok,0.541,0.676,0.675,False,False,False,True,True,False,False,True,True
+SD1,software developer,gelistirme,computer programming,esanlam,0.659,0.773,0.799,False,False,False,True,True,True,True,True,True
+SD1,software developer,gelistirme,technical drawings,yok,0.477,0.613,0.617,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,manage engineering project,yok,0.401,0.74,0.68,False,False,False,False,False,True,True,True,True
+SD1,software developer,gelistirme,ICT debugging tools,yok,0.453,0.745,0.487,False,False,False,False,False,True,True,False,False
+SD1,software developer,gelistirme,develop software prototype,esanlam,0.462,0.728,0.631,False,False,False,False,False,True,True,True,True
+SD1,software developer,gelistirme,interpret technical requirements,dolayli,0.523,0.639,0.533,False,False,False,True,True,False,False,False,False
+SD1,software developer,gelistirme,project management,yok,0.511,0.664,0.789,False,False,False,True,True,False,False,True,True
+SD1,software developer,gelistirme,use technical drawing software,yok,0.507,0.686,0.553,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,integrated development environment software,esanlam,0.419,0.647,0.557,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,develop automated migration methods,yok,0.306,0.669,0.266,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,use software libraries,dolayli,0.626,0.683,0.743,False,False,False,True,True,False,False,True,True
+SD1,software developer,gelistirme,engineering principles,yok,0.531,0.659,0.623,False,False,False,True,True,False,False,True,True
+SD1,software developer,gelistirme,tools for software configuration management,esanlam,0.505,0.736,0.568,False,False,False,False,False,True,True,False,False
+SD1,software developer,gelistirme,define technical requirements,yok,0.503,0.646,0.562,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,utilise computer-aided software engineering tools,yok,0.536,0.752,0.656,False,False,False,True,True,True,True,True,True
+SD1,software developer,gelistirme,create flowchart diagram,yok,0.405,0.629,0.483,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,identify customer requirements,yok,0.427,0.626,0.487,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,analyse software specifications,yok,0.445,0.671,0.534,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,provide technical documentation,esanlam,0.412,0.63,0.604,False,False,False,False,False,False,False,False,False
+SD1,software developer,gelistirme,use software design patterns,esanlam,0.376,0.675,0.519,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,debug software,dolayli,0.522,0.728,0.481,False,False,False,True,True,True,True,False,False
+SD2,software developer,test,perform scientific research,yok,0.246,0.556,0.264,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,engineering processes,yok,0.315,0.555,0.346,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,computer programming,esanlam,0.431,0.603,0.311,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,technical drawings,yok,0.486,0.685,0.507,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,manage engineering project,yok,0.384,0.574,0.489,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,ICT debugging tools,esanlam,0.43,0.714,0.43,False,False,False,False,False,True,True,False,False
+SD2,software developer,test,develop software prototype,yok,0.384,0.643,0.418,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,interpret technical requirements,yok,0.325,0.608,0.387,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,project management,dolayli,0.375,0.635,0.453,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,use technical drawing software,yok,0.486,0.666,0.512,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,integrated development environment software,esanlam,0.406,0.616,0.506,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,develop automated migration methods,dolayli,0.463,0.691,0.274,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,use software libraries,esanlam,0.408,0.659,0.52,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,engineering principles,yok,0.262,0.559,0.371,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,tools for software configuration management,esanlam,0.42,0.692,0.459,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,define technical requirements,yok,0.331,0.616,0.495,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,utilise computer-aided software engineering tools,esanlam,0.434,0.673,0.536,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,create flowchart diagram,yok,0.349,0.648,0.482,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,identify customer requirements,dolayli,0.313,0.578,0.411,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,analyse software specifications,yok,0.39,0.66,0.488,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,provide technical documentation,yok,0.385,0.592,0.386,False,False,False,False,False,False,False,False,False
+SD2,software developer,test,use software design patterns,yok,0.37,0.675,0.42,False,False,False,False,False,False,False,False,False
+SD3,software developer,test,debug software,dolayli,0.562,0.71,0.534,False,False,False,True,True,True,True,False,False
+SD3,software developer,test,perform scientific research,acik,0.39,0.703,0.624,False,False,True,False,True,True,True,True,True
+SD3,software developer,test,engineering processes,yok,0.46,0.641,0.58,False,False,False,False,False,False,False,False,False
+SD3,software developer,test,computer programming,esanlam,0.632,0.695,0.595,False,False,False,True,True,False,False,False,False
+SD3,software developer,test,technical drawings,yok,0.44,0.653,0.646,False,False,False,False,False,False,False,True,True
+SD3,software developer,test,manage engineering project,yok,0.42,0.652,0.561,False,False,False,False,False,False,False,False,False
+SD3,software developer,test,ICT debugging tools,esanlam,0.453,0.745,0.487,False,False,False,False,False,True,True,False,False
+SD3,software developer,test,develop software prototype,yok,0.417,0.68,0.585,False,False,False,False,False,False,False,False,False
+SD3,software developer,test,interpret technical requirements,yok,0.517,0.643,0.56,False,False,False,True,True,False,False,False,False
+SD3,software developer,test,project management,yok,0.55,0.768,0.583,False,False,False,True,True,True,True,False,False
+SD3,software developer,test,use technical drawing software,yok,0.455,0.671,0.678,False,False,False,False,False,False,False,True,True
+SD3,software developer,test,integrated development environment software,acik,0.437,0.66,0.575,False,False,True,False,True,False,True,False,True
+SD3,software developer,test,develop automated migration methods,yok,0.301,0.648,0.372,False,False,False,False,False,False,False,False,False
+SD3,software developer,test,use software libraries,yok,0.519,0.675,0.718,False,False,False,True,True,False,False,True,True
+SD3,software developer,test,engineering principles,acik,0.732,0.824,0.802,False,True,True,True,True,True,True,True,True
+SD3,software developer,test,tools for software configuration management,esanlam,0.55,0.776,0.665,False,False,False,True,True,True,True,True,True
+SD3,software developer,test,define technical requirements,yok,0.477,0.634,0.562,False,False,False,False,False,False,False,False,False
+SD3,software developer,test,utilise computer-aided software engineering tools,yok,0.569,0.735,0.776,False,False,False,True,True,True,True,True,True
+SD3,software developer,test,create flowchart diagram,esanlam,0.576,0.722,0.404,False,False,False,True,True,True,True,False,False
+SD3,software developer,test,identify customer requirements,yok,0.316,0.575,0.279,False,False,False,False,False,False,False,False,False
+SD3,software developer,test,analyse software specifications,yok,0.539,0.733,0.773,False,False,False,True,True,True,True,True,True
+SD3,software developer,test,provide technical documentation,acik,0.528,0.731,0.604,False,False,True,True,True,True,True,False,True
+SD3,software developer,test,use software design patterns,yok,0.555,0.704,0.697,False,False,False,True,True,True,True,True,True
+SD4,software developer,test,debug software,esanlam,0.412,0.705,0.544,False,False,False,False,False,True,True,False,False
+SD4,software developer,test,perform scientific research,yok,0.237,0.557,0.379,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,engineering processes,yok,0.357,0.627,0.391,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,computer programming,dolayli,0.415,0.64,0.455,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,technical drawings,yok,0.311,0.625,0.377,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,manage engineering project,yok,0.397,0.656,0.561,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,ICT debugging tools,esanlam,0.39,0.689,0.437,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,develop software prototype,esanlam,0.547,0.754,0.616,False,False,False,True,True,True,True,False,False
+SD4,software developer,test,interpret technical requirements,yok,0.593,0.763,0.591,False,False,False,True,True,True,True,False,False
+SD4,software developer,test,project management,yok,0.445,0.652,0.566,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,use technical drawing software,yok,0.458,0.697,0.573,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,integrated development environment software,esanlam,0.424,0.664,0.514,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,develop automated migration methods,yok,0.256,0.629,0.244,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,use software libraries,esanlam,0.385,0.706,0.524,False,False,False,False,False,True,True,False,False
+SD4,software developer,test,engineering principles,yok,0.369,0.622,0.472,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,tools for software configuration management,esanlam,0.393,0.723,0.557,False,False,False,False,False,True,True,False,False
+SD4,software developer,test,define technical requirements,acik,0.566,0.742,0.545,False,True,True,True,True,True,True,False,True
+SD4,software developer,test,utilise computer-aided software engineering tools,yok,0.453,0.698,0.549,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,create flowchart diagram,yok,0.074,0.558,0.297,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,identify customer requirements,yok,0.522,0.719,0.553,False,False,False,True,True,True,True,False,False
+SD4,software developer,test,analyse software specifications,acik,0.668,0.792,0.681,False,True,True,True,True,True,True,True,True
+SD4,software developer,test,provide technical documentation,yok,0.399,0.649,0.464,False,False,False,False,False,False,False,False,False
+SD4,software developer,test,use software design patterns,esanlam,0.563,0.781,0.658,False,False,False,True,True,True,True,True,True
+SD5,software developer,test,debug software,yok,0.296,0.612,0.299,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,perform scientific research,yok,0.295,0.588,0.529,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,engineering processes,acik,0.642,0.675,0.644,False,True,True,True,True,False,True,True,True
+SD5,software developer,test,computer programming,dolayli,0.51,0.61,0.369,False,False,False,True,True,False,False,False,False
+SD5,software developer,test,technical drawings,acik,0.591,0.79,0.684,False,True,True,True,True,True,True,True,True
+SD5,software developer,test,manage engineering project,acik,0.508,0.72,0.609,False,True,True,False,True,True,True,False,True
+SD5,software developer,test,ICT debugging tools,yok,0.364,0.686,0.436,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,develop software prototype,yok,0.485,0.646,0.571,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,interpret technical requirements,yok,0.429,0.649,0.506,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,project management,yok,0.423,0.712,0.503,False,False,False,False,False,True,True,False,False
+SD5,software developer,test,use technical drawing software,esanlam,0.551,0.744,0.593,False,False,False,True,True,True,True,False,False
+SD5,software developer,test,integrated development environment software,yok,0.468,0.598,0.439,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,develop automated migration methods,yok,0.303,0.702,0.368,False,False,False,False,False,True,True,False,False
+SD5,software developer,test,use software libraries,esanlam,0.332,0.607,0.453,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,engineering principles,acik,0.731,0.819,0.713,False,True,True,True,True,True,True,True,True
+SD5,software developer,test,tools for software configuration management,yok,0.323,0.658,0.399,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,define technical requirements,yok,0.452,0.669,0.58,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,utilise computer-aided software engineering tools,yok,0.405,0.671,0.531,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,create flowchart diagram,yok,0.203,0.629,0.327,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,identify customer requirements,yok,0.256,0.612,0.441,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,analyse software specifications,yok,0.352,0.65,0.511,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,provide technical documentation,yok,0.391,0.67,0.471,False,False,False,False,False,False,False,False,False
+SD5,software developer,test,use software design patterns,yok,0.352,0.644,0.453,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,web programming,esanlam,0.666,0.733,0.719,False,False,False,True,True,True,True,True,True
+WD1,web developer,gelistirme,collect customer feedback on applications,dolayli,0.341,0.614,0.467,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,implement front-end website design,dolayli,0.64,0.821,0.732,False,False,False,True,True,True,True,True,True
+WD1,web developer,gelistirme,style sheet languages,acik,0.391,0.7,0.479,False,False,True,False,True,True,True,False,True
+WD1,web developer,gelistirme,computer programming,esanlam,0.424,0.662,0.544,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,tools for software configuration management,esanlam,0.466,0.688,0.544,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,debug software,dolayli,0.31,0.657,0.352,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,translate requirement concepts into visual design,yok,0.353,0.659,0.404,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,develop software prototype,yok,0.371,0.653,0.44,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,ICT debugging tools,esanlam,0.291,0.68,0.317,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,use software design patterns,yok,0.315,0.674,0.498,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,content development processes,yok,0.395,0.665,0.481,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,integrated development environment software,esanlam,0.403,0.61,0.518,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,World Wide Web Consortium standards,yok,0.362,0.61,0.546,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,analyse software specifications,yok,0.26,0.638,0.445,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,use markup languages,esanlam,0.529,0.709,0.628,False,False,False,True,True,True,True,True,True
+WD1,web developer,gelistirme,use software libraries,esanlam,0.318,0.627,0.47,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,interpret technical texts,yok,0.213,0.566,0.54,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,provide technical documentation,esanlam,0.345,0.621,0.379,False,False,False,False,False,False,False,False,False
+WD1,web developer,gelistirme,create flowchart diagram,yok,0.277,0.559,0.291,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,web programming,esanlam,0.605,0.657,0.628,False,False,False,True,True,False,False,True,True
+WD2,web developer,test,collect customer feedback on applications,yok,0.241,0.593,0.292,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,implement front-end website design,acik,0.773,0.832,0.818,False,True,True,True,True,True,True,True,True
+WD2,web developer,test,style sheet languages,esanlam,0.322,0.715,0.567,False,False,False,False,False,True,True,False,False
+WD2,web developer,test,computer programming,esanlam,0.422,0.579,0.437,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,tools for software configuration management,esanlam,0.558,0.736,0.483,False,False,False,True,True,True,True,False,False
+WD2,web developer,test,debug software,yok,0.376,0.635,0.382,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,translate requirement concepts into visual design,esanlam,0.63,0.739,0.625,False,False,False,True,True,True,True,True,True
+WD2,web developer,test,develop software prototype,yok,0.444,0.636,0.469,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,ICT debugging tools,yok,0.453,0.745,0.487,False,False,False,False,False,True,True,False,False
+WD2,web developer,test,use software design patterns,yok,0.385,0.659,0.467,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,content development processes,dolayli,0.379,0.655,0.434,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,integrated development environment software,esanlam,0.432,0.64,0.538,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,World Wide Web Consortium standards,acik,0.49,0.692,0.568,False,False,True,False,True,False,True,False,True
+WD2,web developer,test,analyse software specifications,yok,0.391,0.646,0.505,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,use markup languages,esanlam,0.514,0.706,0.573,False,False,False,True,True,True,True,False,False
+WD2,web developer,test,use software libraries,esanlam,0.383,0.657,0.501,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,interpret technical texts,yok,0.308,0.632,0.462,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,provide technical documentation,yok,0.475,0.634,0.604,False,False,False,False,False,False,False,False,False
+WD2,web developer,test,create flowchart diagram,yok,0.212,0.589,0.287,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,web programming,esanlam,0.527,0.684,0.514,False,False,False,True,True,False,False,False,False
+WD3,web developer,test,collect customer feedback on applications,yok,0.245,0.619,0.322,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,implement front-end website design,yok,0.332,0.642,0.431,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,style sheet languages,yok,0.281,0.604,0.367,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,computer programming,esanlam,0.694,0.728,0.684,False,False,False,True,True,True,True,True,True
+WD3,web developer,test,tools for software configuration management,esanlam,0.375,0.691,0.37,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,debug software,esanlam,0.277,0.618,0.431,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,translate requirement concepts into visual design,yok,0.315,0.664,0.318,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,develop software prototype,esanlam,0.49,0.618,0.465,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,ICT debugging tools,yok,0.252,0.638,0.439,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,use software design patterns,yok,0.317,0.626,0.338,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,content development processes,yok,0.324,0.672,0.385,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,integrated development environment software,yok,0.315,0.616,0.4,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,World Wide Web Consortium standards,yok,0.318,0.618,0.4,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,analyse software specifications,yok,0.341,0.639,0.459,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,use markup languages,esanlam,0.533,0.657,0.534,False,False,False,True,True,False,False,False,False
+WD3,web developer,test,use software libraries,esanlam,0.393,0.634,0.462,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,interpret technical texts,dolayli,0.338,0.61,0.376,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,provide technical documentation,yok,0.377,0.648,0.486,False,False,False,False,False,False,False,False,False
+WD3,web developer,test,create flowchart diagram,yok,0.139,0.602,0.276,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,web programming,esanlam,0.513,0.643,0.422,False,False,False,True,True,False,False,False,False
+WD4,web developer,test,collect customer feedback on applications,acik,0.805,0.849,0.865,False,True,True,True,True,True,True,True,True
+WD4,web developer,test,implement front-end website design,yok,0.32,0.686,0.318,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,style sheet languages,esanlam,0.531,0.732,0.459,False,False,False,True,True,True,True,False,False
+WD4,web developer,test,computer programming,esanlam,0.333,0.606,0.402,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,tools for software configuration management,esanlam,0.363,0.658,0.523,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,debug software,yok,0.573,0.762,0.56,False,False,False,True,True,True,True,False,False
+WD4,web developer,test,translate requirement concepts into visual design,yok,0.399,0.653,0.399,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,develop software prototype,yok,0.456,0.693,0.57,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,ICT debugging tools,esanlam,0.374,0.705,0.418,False,False,False,False,False,True,True,False,False
+WD4,web developer,test,use software design patterns,esanlam,0.465,0.729,0.618,False,False,False,False,False,True,True,False,False
+WD4,web developer,test,content development processes,yok,0.392,0.666,0.476,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,integrated development environment software,esanlam,0.364,0.687,0.67,False,False,False,False,False,False,False,True,True
+WD4,web developer,test,World Wide Web Consortium standards,yok,0.376,0.595,0.439,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,analyse software specifications,acik,0.618,0.738,0.698,False,True,True,True,True,True,True,True,True
+WD4,web developer,test,use markup languages,yok,0.434,0.659,0.49,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,use software libraries,esanlam,0.4,0.695,0.575,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,interpret technical texts,yok,0.427,0.668,0.574,False,False,False,False,False,False,False,False,False
+WD4,web developer,test,provide technical documentation,esanlam,0.652,0.792,0.766,False,False,False,True,True,True,True,True,True
+WD4,web developer,test,create flowchart diagram,acik,0.597,0.762,0.627,False,True,True,True,True,True,True,True,True
+WD5,web developer,test,web programming,yok,0.616,0.671,0.542,False,False,False,True,True,False,False,False,False
+WD5,web developer,test,collect customer feedback on applications,yok,0.345,0.65,0.433,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,implement front-end website design,yok,0.393,0.689,0.453,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,style sheet languages,yok,0.264,0.625,0.433,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,computer programming,yok,0.436,0.592,0.346,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,tools for software configuration management,esanlam,0.415,0.606,0.444,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,debug software,yok,0.17,0.537,0.268,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,translate requirement concepts into visual design,dolayli,0.461,0.714,0.553,False,False,False,False,False,True,True,False,False
+WD5,web developer,test,develop software prototype,yok,0.336,0.627,0.502,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,ICT debugging tools,yok,0.221,0.586,0.345,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,use software design patterns,yok,0.324,0.646,0.516,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,content development processes,dolayli,0.427,0.646,0.502,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,integrated development environment software,yok,0.366,0.565,0.415,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,World Wide Web Consortium standards,yok,0.311,0.553,0.41,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,analyse software specifications,yok,0.243,0.607,0.456,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,use markup languages,yok,0.264,0.572,0.328,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,use software libraries,yok,0.244,0.586,0.527,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,interpret technical texts,yok,0.385,0.564,0.409,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,provide technical documentation,yok,0.402,0.638,0.489,False,False,False,False,False,False,False,False,False
+WD5,web developer,test,create flowchart diagram,yok,0.215,0.564,0.357,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,business intelligence,esanlam,0.468,0.636,0.505,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,implement data quality processes,dolayli,0.319,0.651,0.501,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,perform data mining,yok,0.415,0.671,0.553,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,documentation types,yok,0.234,0.586,0.474,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,unstructured data,yok,0.622,0.693,0.679,False,False,False,True,True,False,False,True,True
+DA1,data analyst,gelistirme,apply statistical analysis techniques,dolayli,0.54,0.704,0.632,False,False,False,True,True,True,True,True,True
+DA1,data analyst,gelistirme,data mining,yok,0.482,0.651,0.588,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,data quality assessment,yok,0.341,0.705,0.589,False,False,False,False,False,True,True,False,False
+DA1,data analyst,gelistirme,information confidentiality,yok,0.385,0.606,0.393,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,information structure,yok,0.343,0.594,0.505,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,statistics,acik,1.0,0.867,1.0,False,True,True,True,True,True,True,True,True
+DA1,data analyst,gelistirme,establish data processes,yok,0.461,0.691,0.555,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,analyse big data,yok,0.408,0.693,0.612,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,query languages,esanlam,0.264,0.652,0.324,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,visual presentation techniques,dolayli,0.348,0.615,0.561,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,normalise data,yok,0.382,0.669,0.509,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,integrate ICT data,yok,0.338,0.616,0.451,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,handle data samples,yok,0.295,0.662,0.544,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,perform data cleansing,dolayli,0.375,0.676,0.445,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,information extraction,yok,0.261,0.598,0.464,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,collect ICT data,yok,0.315,0.606,0.445,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,define data quality criteria,yok,0.26,0.617,0.503,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,resource description framework query language,yok,0.271,0.602,0.386,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,interpret current data,dolayli,0.317,0.667,0.454,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,manage data,yok,0.669,0.683,0.622,False,False,False,True,True,False,False,True,True
+DA1,data analyst,gelistirme,information categorisation,yok,0.313,0.591,0.415,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,data models,yok,0.466,0.637,0.564,False,False,False,False,False,False,False,False,False
+DA1,data analyst,gelistirme,execute analytical mathematical calculations,dolayli,0.335,0.643,0.452,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,business intelligence,esanlam,0.48,0.609,0.442,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,implement data quality processes,dolayli,0.678,0.775,0.673,False,False,False,True,True,True,True,True,True
+DA2,data analyst,test,perform data mining,yok,0.449,0.725,0.502,False,False,False,False,False,True,True,False,False
+DA2,data analyst,test,documentation types,yok,0.229,0.612,0.481,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,unstructured data,yok,0.502,0.667,0.547,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,apply statistical analysis techniques,acik,0.509,0.803,0.739,False,True,True,False,True,True,True,True,True
+DA2,data analyst,test,data mining,yok,0.439,0.725,0.472,False,False,False,False,False,True,True,False,False
+DA2,data analyst,test,data quality assessment,yok,0.736,0.773,0.718,False,False,False,True,True,True,True,True,True
+DA2,data analyst,test,information confidentiality,dolayli,0.657,0.678,0.741,False,False,False,True,True,False,False,True,True
+DA2,data analyst,test,information structure,yok,0.344,0.628,0.466,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,statistics,acik,0.458,0.751,0.633,False,False,True,False,True,True,True,True,True
+DA2,data analyst,test,establish data processes,dolayli,0.455,0.687,0.577,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,analyse big data,yok,0.34,0.736,0.534,False,False,False,False,False,True,True,False,False
+DA2,data analyst,test,query languages,esanlam,0.33,0.67,0.391,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,visual presentation techniques,esanlam,0.386,0.629,0.523,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,normalise data,acik,0.521,0.658,0.528,False,True,True,True,True,False,True,False,True
+DA2,data analyst,test,integrate ICT data,dolayli,0.37,0.651,0.42,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,handle data samples,yok,0.366,0.671,0.563,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,perform data cleansing,acik,0.71,0.742,0.716,False,True,True,True,True,True,True,True,True
+DA2,data analyst,test,information extraction,yok,0.289,0.641,0.467,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,collect ICT data,yok,0.315,0.62,0.46,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,define data quality criteria,acik,0.783,0.789,0.779,False,True,True,True,True,True,True,True,True
+DA2,data analyst,test,resource description framework query language,yok,0.335,0.656,0.52,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,interpret current data,yok,0.242,0.625,0.351,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,manage data,yok,0.64,0.74,0.618,False,False,False,True,True,True,True,False,False
+DA2,data analyst,test,information categorisation,yok,0.254,0.578,0.369,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,data models,yok,0.41,0.654,0.537,False,False,False,False,False,False,False,False,False
+DA2,data analyst,test,execute analytical mathematical calculations,yok,0.323,0.568,0.358,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,business intelligence,yok,0.473,0.566,0.476,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,implement data quality processes,yok,0.337,0.63,0.462,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,perform data mining,esanlam,0.526,0.737,0.492,False,False,False,True,True,True,True,False,False
+DA3,data analyst,test,documentation types,yok,0.375,0.605,0.434,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,unstructured data,dolayli,0.521,0.64,0.47,False,False,False,True,True,False,False,False,False
+DA3,data analyst,test,apply statistical analysis techniques,yok,0.407,0.633,0.57,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,data mining,esanlam,0.531,0.727,0.545,False,False,False,True,True,True,True,False,False
+DA3,data analyst,test,data quality assessment,yok,0.356,0.675,0.496,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,information confidentiality,yok,0.32,0.608,0.383,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,information structure,yok,0.371,0.637,0.468,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,statistics,acik,0.599,0.729,0.756,False,True,True,True,True,True,True,True,True
+DA3,data analyst,test,establish data processes,yok,0.367,0.673,0.441,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,analyse big data,dolayli,0.402,0.698,0.447,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,query languages,esanlam,0.504,0.708,0.458,False,False,False,False,False,True,True,False,False
+DA3,data analyst,test,visual presentation techniques,esanlam,0.438,0.659,0.538,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,normalise data,yok,0.409,0.649,0.48,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,integrate ICT data,yok,0.254,0.629,0.313,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,handle data samples,yok,0.24,0.617,0.413,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,perform data cleansing,yok,0.303,0.627,0.393,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,information extraction,dolayli,0.436,0.703,0.557,False,False,False,False,False,True,True,False,False
+DA3,data analyst,test,collect ICT data,yok,0.3,0.604,0.386,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,define data quality criteria,yok,0.285,0.571,0.429,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,resource description framework query language,yok,0.505,0.66,0.59,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,interpret current data,yok,0.202,0.649,0.344,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,manage data,yok,0.413,0.667,0.508,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,information categorisation,dolayli,0.369,0.632,0.535,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,data models,dolayli,0.399,0.611,0.411,False,False,False,False,False,False,False,False,False
+DA3,data analyst,test,execute analytical mathematical calculations,yok,0.24,0.593,0.315,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,business intelligence,acik,0.552,0.69,0.645,False,True,True,True,True,False,True,True,True
+DA4,data analyst,test,implement data quality processes,yok,0.368,0.634,0.514,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,perform data mining,yok,0.385,0.683,0.54,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,documentation types,dolayli,0.415,0.612,0.509,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,unstructured data,yok,0.548,0.732,0.674,False,False,False,True,True,True,True,True,True
+DA4,data analyst,test,apply statistical analysis techniques,yok,0.418,0.715,0.491,False,False,False,False,False,True,True,False,False
+DA4,data analyst,test,data mining,yok,0.408,0.652,0.536,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,data quality assessment,yok,0.441,0.716,0.586,False,False,False,False,False,True,True,False,False
+DA4,data analyst,test,information confidentiality,yok,0.329,0.61,0.364,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,information structure,yok,0.337,0.595,0.466,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,statistics,yok,0.596,0.777,0.636,False,False,True,True,True,True,True,True,True
+DA4,data analyst,test,establish data processes,yok,0.478,0.686,0.549,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,analyse big data,yok,0.473,0.729,0.603,False,False,False,False,False,True,True,False,False
+DA4,data analyst,test,query languages,esanlam,0.434,0.679,0.442,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,visual presentation techniques,esanlam,0.55,0.723,0.523,False,False,False,True,True,True,True,False,False
+DA4,data analyst,test,normalise data,yok,0.438,0.658,0.532,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,integrate ICT data,yok,0.359,0.657,0.43,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,handle data samples,dolayli,0.427,0.696,0.592,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,perform data cleansing,yok,0.342,0.628,0.424,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,information extraction,yok,0.324,0.641,0.48,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,collect ICT data,dolayli,0.33,0.658,0.41,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,define data quality criteria,yok,0.395,0.572,0.558,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,resource description framework query language,yok,0.402,0.649,0.557,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,interpret current data,dolayli,0.315,0.668,0.396,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,manage data,dolayli,0.539,0.715,0.57,False,False,False,True,True,True,True,False,False
+DA4,data analyst,test,information categorisation,yok,0.29,0.548,0.481,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,data models,yok,0.396,0.635,0.504,False,False,False,False,False,False,False,False,False
+DA4,data analyst,test,execute analytical mathematical calculations,yok,0.337,0.636,0.286,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,business intelligence,yok,0.48,0.603,0.409,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,implement data quality processes,yok,0.337,0.645,0.489,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,perform data mining,yok,0.429,0.667,0.521,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,documentation types,yok,0.271,0.612,0.481,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,unstructured data,yok,0.521,0.681,0.635,False,False,False,True,True,False,False,True,True
+DA5,data analyst,test,apply statistical analysis techniques,yok,0.394,0.666,0.456,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,data mining,yok,0.429,0.642,0.532,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,data quality assessment,yok,0.396,0.696,0.556,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,information confidentiality,yok,0.377,0.678,0.385,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,information structure,dolayli,0.371,0.65,0.466,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,statistics,acik,0.531,0.724,0.627,False,True,True,True,True,True,True,True,True
+DA5,data analyst,test,establish data processes,yok,0.41,0.688,0.558,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,analyse big data,yok,0.457,0.688,0.578,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,query languages,esanlam,0.504,0.708,0.458,False,False,False,False,False,True,True,False,False
+DA5,data analyst,test,visual presentation techniques,esanlam,0.424,0.657,0.523,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,normalise data,yok,0.454,0.671,0.48,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,integrate ICT data,dolayli,0.465,0.709,0.44,False,False,False,False,False,True,True,False,False
+DA5,data analyst,test,handle data samples,yok,0.459,0.685,0.546,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,perform data cleansing,yok,0.473,0.718,0.464,False,False,False,False,False,True,True,False,False
+DA5,data analyst,test,information extraction,yok,0.312,0.641,0.467,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,collect ICT data,yok,0.443,0.675,0.49,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,define data quality criteria,yok,0.291,0.63,0.511,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,resource description framework query language,acik,0.67,0.682,0.679,False,False,True,True,True,False,True,True,True
+DA5,data analyst,test,interpret current data,yok,0.251,0.644,0.399,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,manage data,yok,0.587,0.715,0.624,False,False,False,True,True,True,True,True,True
+DA5,data analyst,test,information categorisation,yok,0.347,0.609,0.536,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,data models,dolayli,0.416,0.659,0.51,False,False,False,False,False,False,False,False,False
+DA5,data analyst,test,execute analytical mathematical calculations,yok,0.237,0.609,0.438,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,ICT system user requirements,yok,0.529,0.691,0.517,False,False,False,True,True,False,False,False,False
+SA1,ICT system administrator,gelistirme,hardware components,yok,0.495,0.621,0.409,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,support ICT system users,dolayli,0.634,0.77,0.532,False,False,False,True,True,True,True,False,False
+SA1,ICT system administrator,gelistirme,integrate system components,yok,0.437,0.655,0.497,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,monitor system performance,esanlam,0.397,0.653,0.383,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,implement ICT recovery system,dolayli,0.54,0.656,0.448,False,False,False,True,True,False,False,False,False
+SA1,ICT system administrator,gelistirme,manage system testing,yok,0.382,0.691,0.533,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,administer ICT system,dolayli,0.637,0.729,0.68,False,False,False,True,True,True,True,True,True
+SA1,ICT system administrator,gelistirme,quality assurance methodologies,yok,0.3,0.615,0.488,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,migrate existing data,yok,0.127,0.542,0.287,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,software components libraries,yok,0.318,0.594,0.392,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,apply ICT system usage policies,yok,0.464,0.668,0.524,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,provide technical documentation,esanlam,0.404,0.625,0.494,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,perform backups,esanlam,0.595,0.726,0.625,False,False,False,True,True,True,True,True,True
+SA1,ICT system administrator,gelistirme,manage changes in ICT system,dolayli,0.52,0.708,0.502,False,False,False,True,True,True,True,False,False
+SA1,ICT system administrator,gelistirme,ICT system programming,acik,0.486,0.661,0.529,False,False,True,False,True,False,True,False,True
+SA1,ICT system administrator,gelistirme,solve ICT system problems,yok,0.496,0.686,0.607,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,manage system security,yok,0.479,0.73,0.611,False,False,False,False,False,True,True,False,False
+SA1,ICT system administrator,gelistirme,organisational policies,yok,0.326,0.599,0.54,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,ICT infrastructure,yok,0.475,0.656,0.48,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,maintain ICT system,dolayli,0.535,0.702,0.491,False,False,False,True,True,True,True,False,False
+SA1,ICT system administrator,gelistirme,interpret technical texts,yok,0.277,0.572,0.332,False,False,False,False,False,False,False,False,False
+SA1,ICT system administrator,gelistirme,apply system organisational policies,yok,0.467,0.665,0.676,False,False,False,False,False,False,False,True,True
+SA2,ICT system administrator,test,ICT system user requirements,yok,0.775,0.761,0.753,False,False,False,True,True,True,True,True,True
+SA2,ICT system administrator,test,hardware components,dolayli,0.368,0.581,0.38,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,support ICT system users,yok,0.804,0.756,0.774,False,False,False,True,True,True,True,True,True
+SA2,ICT system administrator,test,integrate system components,yok,0.407,0.593,0.426,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,monitor system performance,yok,0.294,0.621,0.446,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,implement ICT recovery system,acik,0.68,0.711,0.642,False,False,True,True,True,True,True,True,True
+SA2,ICT system administrator,test,manage system testing,yok,0.363,0.673,0.438,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,administer ICT system,acik,0.772,0.773,0.765,False,True,True,True,True,True,True,True,True
+SA2,ICT system administrator,test,quality assurance methodologies,yok,0.303,0.622,0.441,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,migrate existing data,yok,0.098,0.559,0.331,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,software components libraries,yok,0.207,0.572,0.346,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,apply ICT system usage policies,dolayli,0.702,0.711,0.75,False,False,False,True,True,True,True,True,True
+SA2,ICT system administrator,test,provide technical documentation,yok,0.296,0.589,0.293,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,perform backups,yok,0.559,0.687,0.483,False,False,False,True,True,False,False,False,False
+SA2,ICT system administrator,test,manage changes in ICT system,yok,0.673,0.732,0.621,False,False,False,True,True,True,True,True,True
+SA2,ICT system administrator,test,ICT system programming,yok,0.711,0.702,0.724,False,False,False,True,True,True,True,True,True
+SA2,ICT system administrator,test,solve ICT system problems,esanlam,0.731,0.705,0.61,False,False,False,True,True,True,True,False,False
+SA2,ICT system administrator,test,manage system security,acik,0.739,0.777,0.754,False,True,True,True,True,True,True,True,True
+SA2,ICT system administrator,test,organisational policies,dolayli,0.448,0.587,0.436,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,ICT infrastructure,dolayli,0.655,0.71,0.661,False,False,False,True,True,True,True,True,True
+SA2,ICT system administrator,test,maintain ICT system,yok,0.736,0.725,0.636,False,False,False,True,True,True,True,True,True
+SA2,ICT system administrator,test,interpret technical texts,yok,0.221,0.556,0.26,False,False,False,False,False,False,False,False,False
+SA2,ICT system administrator,test,apply system organisational policies,dolayli,0.408,0.611,0.509,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,ICT system user requirements,yok,0.374,0.654,0.428,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,hardware components,dolayli,0.503,0.69,0.663,False,False,False,False,False,False,False,True,True
+SA3,ICT system administrator,test,support ICT system users,yok,0.437,0.644,0.441,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,integrate system components,dolayli,0.417,0.646,0.589,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,monitor system performance,yok,0.3,0.632,0.397,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,implement ICT recovery system,yok,0.277,0.6,0.333,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,manage system testing,dolayli,0.388,0.624,0.505,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,administer ICT system,yok,0.408,0.671,0.542,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,quality assurance methodologies,yok,0.309,0.608,0.378,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,migrate existing data,dolayli,0.52,0.723,0.566,False,False,False,True,True,True,True,False,False
+SA3,ICT system administrator,test,software components libraries,yok,0.304,0.619,0.423,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,apply ICT system usage policies,yok,0.244,0.613,0.415,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,provide technical documentation,yok,0.295,0.66,0.485,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,perform backups,yok,0.333,0.696,0.51,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,manage changes in ICT system,yok,0.418,0.667,0.405,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,ICT system programming,esanlam,0.418,0.656,0.503,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,solve ICT system problems,yok,0.311,0.625,0.373,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,manage system security,yok,0.224,0.619,0.495,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,organisational policies,yok,0.152,0.525,0.355,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,ICT infrastructure,dolayli,0.366,0.662,0.492,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,maintain ICT system,yok,0.272,0.632,0.404,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,interpret technical texts,dolayli,0.214,0.615,0.378,False,False,False,False,False,False,False,False,False
+SA3,ICT system administrator,test,apply system organisational policies,yok,0.175,0.551,0.349,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,ICT system user requirements,acik,0.587,0.684,0.643,False,True,True,True,True,False,True,True,True
+SA4,ICT system administrator,test,hardware components,yok,0.252,0.519,0.333,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,support ICT system users,dolayli,0.617,0.682,0.599,False,False,False,True,True,False,False,False,False
+SA4,ICT system administrator,test,integrate system components,yok,0.301,0.56,0.357,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,monitor system performance,yok,0.423,0.593,0.332,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,implement ICT recovery system,yok,0.516,0.651,0.498,False,False,False,True,True,False,False,False,False
+SA4,ICT system administrator,test,manage system testing,yok,0.251,0.624,0.403,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,administer ICT system,yok,0.571,0.659,0.595,False,False,False,True,True,False,False,False,False
+SA4,ICT system administrator,test,quality assurance methodologies,acik,0.653,0.789,0.678,False,True,True,True,True,True,True,True,True
+SA4,ICT system administrator,test,migrate existing data,yok,0.177,0.514,0.404,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,software components libraries,yok,0.161,0.511,0.324,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,apply ICT system usage policies,yok,0.485,0.635,0.561,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,provide technical documentation,esanlam,0.378,0.569,0.483,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,perform backups,acik,0.407,0.678,0.566,False,True,True,False,True,False,True,False,True
+SA4,ICT system administrator,test,manage changes in ICT system,acik,0.693,0.812,0.754,False,True,True,True,True,True,True,True,True
+SA4,ICT system administrator,test,ICT system programming,yok,0.461,0.627,0.564,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,solve ICT system problems,yok,0.487,0.624,0.45,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,manage system security,yok,0.339,0.627,0.343,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,organisational policies,yok,0.274,0.578,0.299,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,ICT infrastructure,yok,0.454,0.625,0.494,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,maintain ICT system,yok,0.555,0.724,0.577,False,False,False,True,True,True,True,False,False
+SA4,ICT system administrator,test,interpret technical texts,yok,0.202,0.533,0.277,False,False,False,False,False,False,False,False,False
+SA4,ICT system administrator,test,apply system organisational policies,yok,0.366,0.561,0.401,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,ICT system user requirements,yok,0.291,0.582,0.323,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,hardware components,yok,0.269,0.591,0.263,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,support ICT system users,yok,0.337,0.608,0.354,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,integrate system components,yok,0.223,0.58,0.278,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,monitor system performance,dolayli,0.53,0.707,0.492,False,False,False,True,True,True,True,False,False
+SA5,ICT system administrator,test,implement ICT recovery system,yok,0.289,0.6,0.283,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,manage system testing,yok,0.202,0.634,0.346,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,administer ICT system,yok,0.314,0.599,0.367,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,quality assurance methodologies,yok,0.315,0.621,0.278,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,migrate existing data,yok,0.275,0.615,0.229,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,software components libraries,esanlam,0.552,0.619,0.594,False,False,False,True,True,False,False,False,False
+SA5,ICT system administrator,test,apply ICT system usage policies,yok,0.211,0.579,0.219,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,provide technical documentation,yok,0.34,0.591,0.299,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,perform backups,yok,0.164,0.642,0.325,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,manage changes in ICT system,yok,0.316,0.629,0.357,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,ICT system programming,acik,0.529,0.705,0.52,False,False,True,True,True,True,True,False,True
+SA5,ICT system administrator,test,solve ICT system problems,dolayli,0.382,0.656,0.39,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,manage system security,yok,0.223,0.603,0.285,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,organisational policies,yok,0.231,0.549,0.317,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,ICT infrastructure,yok,0.259,0.596,0.356,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,maintain ICT system,yok,0.232,0.583,0.318,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,interpret technical texts,yok,0.267,0.581,0.326,False,False,False,False,False,False,False,False,False
+SA5,ICT system administrator,test,apply system organisational policies,yok,0.241,0.58,0.317,False,False,False,False,False,False,False,False,False
