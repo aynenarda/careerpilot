@@ -1,0 +1,4802 @@
+[
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7403400873741427,
+  "rho_akicilik": 0.6954982837424312,
+  "mutlak_yuzde_hata": 1.8722410357616242,
+  "ort_oran": 2.8722410357616237
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7128787431193794,
+  "rho_akicilik": 0.6507531381052072,
+  "mutlak_yuzde_hata": 1.6915313696107812,
+  "ort_oran": 2.6915313696107814
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6847038809656374,
+  "rho_akicilik": 0.612430633576774,
+  "mutlak_yuzde_hata": 1.5372307966543262,
+  "ort_oran": 2.5372307966543257
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6696084770526564,
+  "rho_akicilik": 0.5801234721557935,
+  "mutlak_yuzde_hata": 1.3373085958159487,
+  "ort_oran": 2.335893211200564
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7507979592558531,
+  "rho_akicilik": 0.7064289395123539,
+  "mutlak_yuzde_hata": 1.4473637917637918,
+  "ort_oran": 2.4473637917637916
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7193360463858598,
+  "rho_akicilik": 0.659351105590123,
+  "mutlak_yuzde_hata": 1.308314385124679,
+  "ort_oran": 2.308314385124679
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7058819237653822,
+  "rho_akicilik": 0.639335994582857,
+  "mutlak_yuzde_hata": 1.1981041021070433,
+  "ort_oran": 2.1954091082120493
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6784037021813681,
+  "rho_akicilik": 0.596054664153628,
+  "mutlak_yuzde_hata": 1.0546833712039592,
+  "ort_oran": 2.0472534122740007
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7711062004016438,
+  "rho_akicilik": 0.7056082595425847,
+  "mutlak_yuzde_hata": 0.9248889231683349,
+  "ort_oran": 1.9240252868046988
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7438490303318024,
+  "rho_akicilik": 0.6623258186304897,
+  "mutlak_yuzde_hata": 0.823130555718791,
+  "ort_oran": 1.819000496888732
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7227579286583793,
+  "rho_akicilik": 0.6253650177233321,
+  "mutlak_yuzde_hata": 0.7539161898558957,
+  "ort_oran": 1.744036636076342
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7041711447127381,
+  "rho_akicilik": 0.5872808131650273,
+  "mutlak_yuzde_hata": 0.6791114418261477,
+  "ort_oran": 1.660819245133951
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7841556966409888,
+  "rho_akicilik": 0.7028145369371739,
+  "mutlak_yuzde_hata": 0.6655054014612838,
+  "ort_oran": 1.6632893841452665
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7564533663938449,
+  "rho_akicilik": 0.6519634063517433,
+  "mutlak_yuzde_hata": 0.583763942103648,
+  "ort_oran": 1.5726000004897065
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7429546798575788,
+  "rho_akicilik": 0.6189335878359318,
+  "mutlak_yuzde_hata": 0.5353912956324721,
+  "ort_oran": 1.514804149445326
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7292777518268513,
+  "rho_akicilik": 0.5939047353131208,
+  "mutlak_yuzde_hata": 0.48780455737073386,
+  "ort_oran": 1.4553107123268887
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7572549830670241,
+  "rho_akicilik": 0.7111967705173483,
+  "mutlak_yuzde_hata": 1.3121108212049388,
+  "ort_oran": 2.3121108212049384
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7329832133130509,
+  "rho_akicilik": 0.6654134165844198,
+  "mutlak_yuzde_hata": 1.1562955364896543,
+  "ort_oran": 2.156295536489654
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.710518503091165,
+  "rho_akicilik": 0.6313438773246033,
+  "mutlak_yuzde_hata": 1.0309185934980052,
+  "ort_oran": 2.0265693871487986
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6983365350462906,
+  "rho_akicilik": 0.5995979352344804,
+  "mutlak_yuzde_hata": 0.8741517428649781,
+  "ort_oran": 1.8635457932590285
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7818296220765723,
+  "rho_akicilik": 0.72109320439471,
+  "mutlak_yuzde_hata": 0.9986080540374658,
+  "ort_oran": 1.9977444176738295
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7609141722395762,
+  "rho_akicilik": 0.6820463046749314,
+  "mutlak_yuzde_hata": 0.8768679203149792,
+  "ort_oran": 1.8746709506180095
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7543386722438942,
+  "rho_akicilik": 0.6666730093224403,
+  "mutlak_yuzde_hata": 0.7842540361599185,
+  "ort_oran": 1.7783398503457326
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7271619029397426,
+  "rho_akicilik": 0.6198978339561281,
+  "mutlak_yuzde_hata": 0.6766146933132227,
+  "ort_oran": 1.6591662917148213
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7902808930109434,
+  "rho_akicilik": 0.7169607636706611,
+  "mutlak_yuzde_hata": 0.6480027727174786,
+  "ort_oran": 1.6421391363538422
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7765776510542991,
+  "rho_akicilik": 0.6831619254140877,
+  "mutlak_yuzde_hata": 0.5599594568829864,
+  "ort_oran": 1.547996308919838
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7624714157089975,
+  "rho_akicilik": 0.6535656230428781,
+  "mutlak_yuzde_hata": 0.5082369047619048,
+  "ort_oran": 1.4852285742035742
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7479412343265593,
+  "rho_akicilik": 0.6275044520025029,
+  "mutlak_yuzde_hata": 0.4585851148851149,
+  "ort_oran": 1.4174378066378064
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8081517649704434,
+  "rho_akicilik": 0.7200865730236232,
+  "mutlak_yuzde_hata": 0.4664532472429531,
+  "ort_oran": 1.4560799427696487
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7878106664423244,
+  "rho_akicilik": 0.6763354968437371,
+  "mutlak_yuzde_hata": 0.4031372013607308,
+  "ort_oran": 1.3765283657518954
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7783905440395738,
+  "rho_akicilik": 0.6432036166239863,
+  "mutlak_yuzde_hata": 0.36628311965811966,
+  "ort_oran": 1.3240793623043623
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7686855518259302,
+  "rho_akicilik": 0.6252163566485941,
+  "mutlak_yuzde_hata": 0.33366191586191585,
+  "ort_oran": 1.2725162504162504
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7827538991040244,
+  "rho_akicilik": 0.7325429344835542,
+  "mutlak_yuzde_hata": 0.9785931228901819,
+  "ort_oran": 1.9775216943187532
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7635703687265604,
+  "rho_akicilik": 0.6934477406334132,
+  "mutlak_yuzde_hata": 0.8444344343564931,
+  "ort_oran": 1.8424185613406203
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7502731585514535,
+  "rho_akicilik": 0.6683753941869084,
+  "mutlak_yuzde_hata": 0.740541351948705,
+  "ort_oran": 1.7300427949501478
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7416361297765816,
+  "rho_akicilik": 0.6384018182525765,
+  "mutlak_yuzde_hata": 0.617561393018746,
+  "ort_oran": 1.5942807958381489
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7969951275472891,
+  "rho_akicilik": 0.7307188281215358,
+  "mutlak_yuzde_hata": 0.7347502388134742,
+  "ort_oran": 1.7321485072117426
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7780796259950181,
+  "rho_akicilik": 0.6939497782009781,
+  "mutlak_yuzde_hata": 0.6298157771966596,
+  "ort_oran": 1.621334924715807
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7734122556969892,
+  "rho_akicilik": 0.6816013206846318,
+  "mutlak_yuzde_hata": 0.5550144055291114,
+  "ort_oran": 1.5379940703087762
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7467290733713438,
+  "rho_akicilik": 0.6336968535715922,
+  "mutlak_yuzde_hata": 0.48069698242933534,
+  "ort_oran": 1.4391142207465737
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8079076499248563,
+  "rho_akicilik": 0.7252768914015004,
+  "mutlak_yuzde_hata": 0.4905257414154473,
+  "ort_oran": 1.4804176606073665
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7992411458676232,
+  "rho_akicilik": 0.6966552092573024,
+  "mutlak_yuzde_hata": 0.4147482208967503,
+  "ort_oran": 1.3927543647528942
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7888480684675545,
+  "rho_akicilik": 0.670895837178142,
+  "mutlak_yuzde_hata": 0.372741181041181,
+  "ort_oran": 1.3346321567321568
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7778052953804617,
+  "rho_akicilik": 0.6458448142522673,
+  "mutlak_yuzde_hata": 0.33493746531246527,
+  "ort_oran": 1.2727606032856034
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8110133300997091,
+  "rho_akicilik": 0.7245312187689892,
+  "mutlak_yuzde_hata": 0.348346974104327,
+  "ort_oran": 1.323402746110099
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7976321594707547,
+  "rho_akicilik": 0.6834602221671481,
+  "mutlak_yuzde_hata": 0.30456976716094364,
+  "ort_oran": 1.2522615087526852
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7898806577790826,
+  "rho_akicilik": 0.6529417360607573,
+  "mutlak_yuzde_hata": 0.2791521633595163,
+  "ort_oran": 1.2061119281045753
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7830598168814532,
+  "rho_akicilik": 0.6408247964004739,
+  "mutlak_yuzde_hata": 0.2594796608620138,
+  "ort_oran": 1.1579418176594645
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7994296155931023,
+  "rho_akicilik": 0.7397824529219473,
+  "mutlak_yuzde_hata": 0.7510361540420363,
+  "ort_oran": 1.7490123445182268
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7871148135384866,
+  "rho_akicilik": 0.7100778698035026,
+  "mutlak_yuzde_hata": 0.6322428334737158,
+  "ort_oran": 1.6266110874419697
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7757484572746954,
+  "rho_akicilik": 0.6852550043442823,
+  "mutlak_yuzde_hata": 0.5490314637976403,
+  "ort_oran": 1.527659441375618
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.762043675236838,
+  "rho_akicilik": 0.6556275859725288,
+  "mutlak_yuzde_hata": 0.45865077781695424,
+  "ort_oran": 1.4137285611447374
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8128700011227714,
+  "rho_akicilik": 0.7346316718758942,
+  "mutlak_yuzde_hata": 0.5652645304042363,
+  "ort_oran": 1.5596358146755205
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7997036594244926,
+  "rho_akicilik": 0.7015593342601155,
+  "mutlak_yuzde_hata": 0.47227606445841736,
+  "ort_oran": 1.4570031484855013
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.8005171576688236,
+  "rho_akicilik": 0.6952589523789626,
+  "mutlak_yuzde_hata": 0.41197040263657914,
+  "ort_oran": 1.3838019988181753
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7784867452261013,
+  "rho_akicilik": 0.6554817931382384,
+  "mutlak_yuzde_hata": 0.35934483294483294,
+  "ort_oran": 1.2981635697635698
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8076386449881001,
+  "rho_akicilik": 0.7183901958059138,
+  "mutlak_yuzde_hata": 0.38123092626327926,
+  "ort_oran": 1.3590811427134957
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.8008367596117733,
+  "rho_akicilik": 0.6884828499852653,
+  "mutlak_yuzde_hata": 0.3220657156568921,
+  "ort_oran": 1.2791847299759065
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7933149939425268,
+  "rho_akicilik": 0.6610768239325824,
+  "mutlak_yuzde_hata": 0.2936057875131405,
+  "ort_oran": 1.2264897946824418
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.785802807200183,
+  "rho_akicilik": 0.6406053781947971,
+  "mutlak_yuzde_hata": 0.26673299641534937,
+  "ort_oran": 1.1689191070367542
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8142817384689157,
+  "rho_akicilik": 0.7107010241483535,
+  "mutlak_yuzde_hata": 0.28241179653679654,
+  "ort_oran": 1.2390146103896105
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7935059543113361,
+  "rho_akicilik": 0.665211765302314,
+  "mutlak_yuzde_hata": 0.2533688014599779,
+  "ort_oran": 1.1738291450379685
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7794454310826769,
+  "rho_akicilik": 0.6248906954915705,
+  "mutlak_yuzde_hata": 0.2397852227837522,
+  "ort_oran": 1.1301814105828811
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7680453683763686,
+  "rho_akicilik": 0.6095677119091125,
+  "mutlak_yuzde_hata": 0.2308732541967836,
+  "ort_oran": 1.0843732770497476
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8189290588248949,
+  "rho_akicilik": 0.7396902791897918,
+  "mutlak_yuzde_hata": 0.48426910279263224,
+  "ort_oran": 1.4754607333842629
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.8069689762001945,
+  "rho_akicilik": 0.7073626182180887,
+  "mutlak_yuzde_hata": 0.3983063766299061,
+  "ort_oran": 1.3721951767187062
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.8022649441482735,
+  "rho_akicilik": 0.686826189572227,
+  "mutlak_yuzde_hata": 0.34015721304838953,
+  "ort_oran": 1.2890955231043468
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7937610725169716,
+  "rho_akicilik": 0.6643216969801087,
+  "mutlak_yuzde_hata": 0.2938031088192853,
+  "ort_oran": 1.2008689302527538
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.810779549512427,
+  "rho_akicilik": 0.7138482744527961,
+  "mutlak_yuzde_hata": 0.3812395148968678,
+  "ort_oran": 1.3560821833395362
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.798892388926099,
+  "rho_akicilik": 0.6805949242321461,
+  "mutlak_yuzde_hata": 0.314053663003663,
+  "ort_oran": 1.2648344821844821
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.8039663738157597,
+  "rho_akicilik": 0.6761543833601966,
+  "mutlak_yuzde_hata": 0.2770812972974737,
+  "ort_oran": 1.202046197430021
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7857659582451648,
+  "rho_akicilik": 0.6357170641122883,
+  "mutlak_yuzde_hata": 0.25108300751536045,
+  "ort_oran": 1.1303359291035764
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7915300222194503,
+  "rho_akicilik": 0.6840832239395639,
+  "mutlak_yuzde_hata": 0.273066087507264,
+  "ort_oran": 1.214042481701305
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7873095601941776,
+  "rho_akicilik": 0.6537770342280493,
+  "mutlak_yuzde_hata": 0.24024848093083387,
+  "ort_oran": 1.144584352902
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7784777217351176,
+  "rho_akicilik": 0.6278594539716552,
+  "mutlak_yuzde_hata": 0.2298095409492468,
+  "ort_oran": 1.0993640854243796
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7670054615238742,
+  "rho_akicilik": 0.6073713990875931,
+  "mutlak_yuzde_hata": 0.22425579747050337,
+  "ort_oran": 1.0502610745463685
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.781570512225246,
+  "rho_akicilik": 0.6754375685705151,
+  "mutlak_yuzde_hata": 0.23312792648527944,
+  "ort_oran": 1.1265051959478432
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7641650082294286,
+  "rho_akicilik": 0.635019019151018,
+  "mutlak_yuzde_hata": 0.22316498191351133,
+  "ort_oran": 1.0713495369010075
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7491074411893494,
+  "rho_akicilik": 0.6011693619806161,
+  "mutlak_yuzde_hata": 0.22156303467774058,
+  "ort_oran": 1.0349331580184522
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.734822925096193,
+  "rho_akicilik": 0.5884314386724824,
+  "mutlak_yuzde_hata": 0.22386340375310965,
+  "ort_oran": 0.9955132640235581
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8109540189139491,
+  "rho_akicilik": 0.7159134010762752,
+  "mutlak_yuzde_hata": 0.3472093933843934,
+  "ort_oran": 1.3108931596181597
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.796283062383351,
+  "rho_akicilik": 0.6754169996514467,
+  "mutlak_yuzde_hata": 0.28712904317904314,
+  "ort_oran": 1.2198885059385058
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7920905110896717,
+  "rho_akicilik": 0.656802112929074,
+  "mutlak_yuzde_hata": 0.2541964865200159,
+  "ort_oran": 1.1513428630193339
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7826103276709377,
+  "rho_akicilik": 0.6368398260919813,
+  "mutlak_yuzde_hata": 0.23786229016081956,
+  "ort_oran": 1.0753496978511685
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8057624357004326,
+  "rho_akicilik": 0.7091064170665389,
+  "mutlak_yuzde_hata": 0.28346342905460553,
+  "ort_oran": 1.2285356052444287
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7944143530570097,
+  "rho_akicilik": 0.6741122481553716,
+  "mutlak_yuzde_hata": 0.24190541647894587,
+  "ort_oran": 1.147791764118235
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.8023662763405178,
+  "rho_akicilik": 0.6715530623761868,
+  "mutlak_yuzde_hata": 0.22290770389740983,
+  "ort_oran": 1.0940838045940986
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.778484380291165,
+  "rho_akicilik": 0.6258008846986007,
+  "mutlak_yuzde_hata": 0.2195694366091425,
+  "ort_oran": 1.0328350144953087
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7656790928334324,
+  "rho_akicilik": 0.6719764692056056,
+  "mutlak_yuzde_hata": 0.2353350757086051,
+  "ort_oran": 1.1183289269553975
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.751214365717894,
+  "rho_akicilik": 0.6357925004180153,
+  "mutlak_yuzde_hata": 0.22557089071059658,
+  "ort_oran": 1.0594141464744404
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7472921388273659,
+  "rho_akicilik": 0.6101777443305642,
+  "mutlak_yuzde_hata": 0.2225730338289162,
+  "ort_oran": 1.0201653944095121
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7406785764818803,
+  "rho_akicilik": 0.5983946266894447,
+  "mutlak_yuzde_hata": 0.22387877808466045,
+  "ort_oran": 0.9768987110928288
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7445901320338251,
+  "rho_akicilik": 0.6421413966486615,
+  "mutlak_yuzde_hata": 0.2198210128107187,
+  "ort_oran": 1.0527265174368114
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7322330232934384,
+  "rho_akicilik": 0.6027436494426073,
+  "mutlak_yuzde_hata": 0.22151313539401776,
+  "ort_oran": 1.006712028331146
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7180181347547071,
+  "rho_akicilik": 0.5674094381417657,
+  "mutlak_yuzde_hata": 0.22665675092880974,
+  "ort_oran": 0.9746516739796152
+ },
+ {
+  "sessizlik_db": -15,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6987605199825497,
+  "rho_akicilik": 0.5497048589455009,
+  "mutlak_yuzde_hata": 0.23602559042264926,
+  "ort_oran": 0.9375445505474916
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7170002887752845,
+  "rho_akicilik": 0.6823879822750921,
+  "mutlak_yuzde_hata": 2.2544699029728443,
+  "ort_oran": 3.2544699029728443
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.691466610529979,
+  "rho_akicilik": 0.6355926427811308,
+  "mutlak_yuzde_hata": 1.9902666526284172,
+  "ort_oran": 2.9902666526284176
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6725247349245963,
+  "rho_akicilik": 0.5996581651482804,
+  "mutlak_yuzde_hata": 1.767813390694273,
+  "ort_oran": 2.7678133906942732
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.657905630414985,
+  "rho_akicilik": 0.5707041025386944,
+  "mutlak_yuzde_hata": 1.4951739110562638,
+  "ort_oran": 2.495173911056264
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7364112584665724,
+  "rho_akicilik": 0.6947180191910127,
+  "mutlak_yuzde_hata": 1.7345237057060587,
+  "ort_oran": 2.7345237057060587
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7048198860819159,
+  "rho_akicilik": 0.6483118828389808,
+  "mutlak_yuzde_hata": 1.5313335453761925,
+  "ort_oran": 2.5313335453761923
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6923041753573214,
+  "rho_akicilik": 0.6253697179196769,
+  "mutlak_yuzde_hata": 1.3722224770327711,
+  "ort_oran": 2.371651048461343
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6647613129881215,
+  "rho_akicilik": 0.581869158194368,
+  "mutlak_yuzde_hata": 1.1779920319876203,
+  "ort_oran": 2.173712522608111
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7542578125968905,
+  "rho_akicilik": 0.6966242393272376,
+  "mutlak_yuzde_hata": 1.0948556675350791,
+  "ort_oran": 2.0943556675350794
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7254267733473508,
+  "rho_akicilik": 0.6508296013427625,
+  "mutlak_yuzde_hata": 0.9500830976213328,
+  "ort_oran": 1.947595796034031
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7093382503122332,
+  "rho_akicilik": 0.6183654110114537,
+  "mutlak_yuzde_hata": 0.8499945670342729,
+  "ort_oran": 1.8438466593863652
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6946552731510695,
+  "rho_akicilik": 0.5789643129640164,
+  "mutlak_yuzde_hata": 0.7478487489634549,
+  "ort_oran": 1.734064533179239
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7773398988083534,
+  "rho_akicilik": 0.6938915375019471,
+  "mutlak_yuzde_hata": 0.767441659647542,
+  "ort_oran": 1.7662749929808754
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7495686376988456,
+  "rho_akicilik": 0.6440437375545821,
+  "mutlak_yuzde_hata": 0.6553431906328965,
+  "ort_oran": 1.648420030459736
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7370932538639899,
+  "rho_akicilik": 0.6113030580074889,
+  "mutlak_yuzde_hata": 0.5856701390113156,
+  "ort_oran": 1.5698432103843871
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7268192380595669,
+  "rho_akicilik": 0.5904354964491233,
+  "mutlak_yuzde_hata": 0.5236188264350029,
+  "ort_oran": 1.4953281559943326
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7325179947078128,
+  "rho_akicilik": 0.6955446482864929,
+  "mutlak_yuzde_hata": 1.6142891556156262,
+  "ort_oran": 2.6142891556156265
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7095131750312539,
+  "rho_akicilik": 0.6511569100960002,
+  "mutlak_yuzde_hata": 1.3924018318283025,
+  "ort_oran": 2.3924018318283022
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.695635378986104,
+  "rho_akicilik": 0.6187022096120571,
+  "mutlak_yuzde_hata": 1.2074535851403498,
+  "ort_oran": 2.2046154899022548
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.68344829198713,
+  "rho_akicilik": 0.5912148965759062,
+  "mutlak_yuzde_hata": 0.9911272201654554,
+  "ort_oran": 1.9844037103419456
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7648533736250448,
+  "rho_akicilik": 0.7101699152400917,
+  "mutlak_yuzde_hata": 1.2223964977832624,
+  "ort_oran": 2.2218964977832623
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7447039382548513,
+  "rho_akicilik": 0.6717147619040486,
+  "mutlak_yuzde_hata": 1.0470492323036442,
+  "ort_oran": 2.045660343414755
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7359747538891416,
+  "rho_akicilik": 0.6524951386659347,
+  "mutlak_yuzde_hata": 0.9144193613575966,
+  "ort_oran": 1.9112209486591842
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7075545132029457,
+  "rho_akicilik": 0.6028851773418431,
+  "mutlak_yuzde_hata": 0.7665870598355893,
+  "ort_oran": 1.7534164804150099
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.77895677575636,
+  "rho_akicilik": 0.7098232148954948,
+  "mutlak_yuzde_hata": 0.7715462736609795,
+  "ort_oran": 1.7674430990578052
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7651853631101421,
+  "rho_akicilik": 0.6733437577916273,
+  "mutlak_yuzde_hata": 0.6490233818469112,
+  "ort_oran": 1.6410556162791459
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7531830132977783,
+  "rho_akicilik": 0.6470392175307067,
+  "mutlak_yuzde_hata": 0.572144869019869,
+  "ort_oran": 1.554795412920413
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7402148448551545,
+  "rho_akicilik": 0.6164617859052051,
+  "mutlak_yuzde_hata": 0.5021110500610501,
+  "ort_oran": 1.46683214008214
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8002737661096861,
+  "rho_akicilik": 0.7039444322307309,
+  "mutlak_yuzde_hata": 0.5418933127330187,
+  "ort_oran": 1.5364012492409551
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7815433053792683,
+  "rho_akicilik": 0.6628457254890903,
+  "mutlak_yuzde_hata": 0.4512167884403178,
+  "ort_oran": 1.4328364243599536
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7732324702296016,
+  "rho_akicilik": 0.631891320000398,
+  "mutlak_yuzde_hata": 0.3992584054834055,
+  "ort_oran": 1.3642503191253192
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.766717102405999,
+  "rho_akicilik": 0.6185392652145597,
+  "mutlak_yuzde_hata": 0.3552417970917971,
+  "ort_oran": 1.3012138805638807
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7591397919700011,
+  "rho_akicilik": 0.7148820606420788,
+  "mutlak_yuzde_hata": 1.2202100104144222,
+  "ort_oran": 2.2191385818429934
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7393530232442137,
+  "rho_akicilik": 0.6760198875023152,
+  "mutlak_yuzde_hata": 1.033385149164561,
+  "ort_oran": 2.0318137205931324
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7310625494457879,
+  "rho_akicilik": 0.6497872615856433,
+  "mutlak_yuzde_hata": 0.8778210017107076,
+  "ort_oran": 1.8714097462994523
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7204751218865822,
+  "rho_akicilik": 0.623801317371757,
+  "mutlak_yuzde_hata": 0.7106356132429662,
+  "ort_oran": 1.691950154257507
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7861341473987394,
+  "rho_akicilik": 0.7240227231584729,
+  "mutlak_yuzde_hata": 0.9122610113742466,
+  "ort_oran": 1.9105229161361512
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7670483303487254,
+  "rho_akicilik": 0.6874827577916127,
+  "mutlak_yuzde_hata": 0.7604045328854152,
+  "ort_oran": 1.7548172312981136
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7623536690921736,
+  "rho_akicilik": 0.6715656269394186,
+  "mutlak_yuzde_hata": 0.6523485103132162,
+  "ort_oran": 1.6407452913099971
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7335001413401046,
+  "rho_akicilik": 0.6215988225196404,
+  "mutlak_yuzde_hata": 0.5460754373077903,
+  "ort_oran": 1.5111882467205997
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8012558890300775,
+  "rho_akicilik": 0.7199584949643281,
+  "mutlak_yuzde_hata": 0.5864534969932028,
+  "ort_oran": 1.5803392112789172
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7933015330175245,
+  "rho_akicilik": 0.6890730035501216,
+  "mutlak_yuzde_hata": 0.4785543592028886,
+  "ort_oran": 1.463914615613145
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7842092684528982,
+  "rho_akicilik": 0.6661385746617114,
+  "mutlak_yuzde_hata": 0.4154151681651681,
+  "ort_oran": 1.3868238927738927
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7750039636415782,
+  "rho_akicilik": 0.6417155607109498,
+  "mutlak_yuzde_hata": 0.36396746864246865,
+  "ort_oran": 1.3097369269619268
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.798915236763438,
+  "rho_akicilik": 0.7041787895778372,
+  "mutlak_yuzde_hata": 0.40723009653744946,
+  "ort_oran": 1.3898275712849242
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7896807292847269,
+  "rho_akicilik": 0.6669692976098308,
+  "mutlak_yuzde_hata": 0.33915888360006,
+  "ort_oran": 1.2980555757967522
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7864561953117932,
+  "rho_akicilik": 0.6399537274170433,
+  "mutlak_yuzde_hata": 0.30138902649637944,
+  "ort_oran": 1.2388300766227238
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.784929652123479,
+  "rho_akicilik": 0.6344208722101241,
+  "mutlak_yuzde_hata": 0.27196306079541377,
+  "ort_oran": 1.1807015967692438
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7805774597625099,
+  "rho_akicilik": 0.7233704345358951,
+  "mutlak_yuzde_hata": 0.9504214370596724,
+  "ort_oran": 1.949350008488244
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7699250938647959,
+  "rho_akicilik": 0.697116226516016,
+  "mutlak_yuzde_hata": 0.7852681708814061,
+  "ort_oran": 1.7821411867544221
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7651063176402223,
+  "rho_akicilik": 0.6735376650714093,
+  "mutlak_yuzde_hata": 0.6529175238160533,
+  "ort_oran": 1.64118722078575
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7465450770291585,
+  "rho_akicilik": 0.6405903431739894,
+  "mutlak_yuzde_hata": 0.5267874356036122,
+  "ort_oran": 1.4908159126820892
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8029244380049402,
+  "rho_akicilik": 0.7268488992587804,
+  "mutlak_yuzde_hata": 0.7119821905218964,
+  "ort_oran": 1.7090583809980868
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7895082319141132,
+  "rho_akicilik": 0.695892665185917,
+  "mutlak_yuzde_hata": 0.578778079110432,
+  "ort_oran": 1.5684780791104322
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7907419297328658,
+  "rho_akicilik": 0.6869659597566649,
+  "mutlak_yuzde_hata": 0.48799840241457887,
+  "ort_oran": 1.4676522652184416
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7706001439359222,
+  "rho_akicilik": 0.6461500688455671,
+  "mutlak_yuzde_hata": 0.4071341158841159,
+  "ort_oran": 1.3552833444333445
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8004179692217049,
+  "rho_akicilik": 0.7056398347133402,
+  "mutlak_yuzde_hata": 0.4545360322683853,
+  "ort_oran": 1.440172540204893
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7983142023649176,
+  "rho_akicilik": 0.6765708934680958,
+  "mutlak_yuzde_hata": 0.36519040208157855,
+  "ort_oran": 1.3347561696473462
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7912317061725229,
+  "rho_akicilik": 0.6526515481123004,
+  "mutlak_yuzde_hata": 0.32179510375245673,
+  "ort_oran": 1.266058664701312
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7818309551868219,
+  "rho_akicilik": 0.6311426764737685,
+  "mutlak_yuzde_hata": 0.2842727233550763,
+  "ort_oran": 1.1958621972798442
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8025790682673658,
+  "rho_akicilik": 0.6894752582973208,
+  "mutlak_yuzde_hata": 0.3281081002331002,
+  "ort_oran": 1.2931465562215563
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.790688744090389,
+  "rho_akicilik": 0.6511241578156103,
+  "mutlak_yuzde_hata": 0.27901157535275184,
+  "ort_oran": 1.2113882692470928
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7790725249607954,
+  "rho_akicilik": 0.6134050712945691,
+  "mutlak_yuzde_hata": 0.2550496971982266,
+  "ort_oran": 1.15643048928196
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.771799267781791,
+  "rho_akicilik": 0.6035166023428337,
+  "mutlak_yuzde_hata": 0.2383017978753273,
+  "ort_oran": 1.1029259632524337
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.8034179826964883,
+  "rho_akicilik": 0.7301404833896059,
+  "mutlak_yuzde_hata": 0.6179923462158756,
+  "ort_oran": 1.6148018700253992
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7931737581979461,
+  "rho_akicilik": 0.701517615016258,
+  "mutlak_yuzde_hata": 0.4924448104183399,
+  "ort_oran": 1.4762191249926546
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7966532918173259,
+  "rho_akicilik": 0.6811849172687644,
+  "mutlak_yuzde_hata": 0.3959472008383773,
+  "ort_oran": 1.3602380250468487
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7861225196301564,
+  "rho_akicilik": 0.6554763077166497,
+  "mutlak_yuzde_hata": 0.32592715144332796,
+  "ort_oran": 1.2477158166996403
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.797273821816652,
+  "rho_akicilik": 0.7016195351377275,
+  "mutlak_yuzde_hata": 0.47488629589364884,
+  "ort_oran": 1.4591496436569966
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7900861133190861,
+  "rho_akicilik": 0.6748137498740868,
+  "mutlak_yuzde_hata": 0.3730042735042735,
+  "ort_oran": 1.3366487734487738
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7971770570203159,
+  "rho_akicilik": 0.6725800564699642,
+  "mutlak_yuzde_hata": 0.3125690262352027,
+  "ort_oran": 1.2532994830333066
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7795226112282685,
+  "rho_akicilik": 0.6314381591350834,
+  "mutlak_yuzde_hata": 0.2701204478528008,
+  "ort_oran": 1.1626897197573667
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7764929056470119,
+  "rho_akicilik": 0.6693415442427081,
+  "mutlak_yuzde_hata": 0.3192307728219492,
+  "ort_oran": 1.268952188661012
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7864231763246448,
+  "rho_akicilik": 0.644756184585421,
+  "mutlak_yuzde_hata": 0.2615912326235856,
+  "ort_oran": 1.179005748173395
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7824613507657644,
+  "rho_akicilik": 0.6239196037571021,
+  "mutlak_yuzde_hata": 0.241633589123295,
+  "ort_oran": 1.124083848994143
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.765961479362446,
+  "rho_akicilik": 0.6010581378417037,
+  "mutlak_yuzde_hata": 0.2309671250318309,
+  "ort_oran": 1.0667249717602658
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7635696154211473,
+  "rho_akicilik": 0.6498718273603912,
+  "mutlak_yuzde_hata": 0.26193878784614083,
+  "ort_oran": 1.1665065778992252
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7543742637327481,
+  "rho_akicilik": 0.6169376038227171,
+  "mutlak_yuzde_hata": 0.2387503076988371,
+  "ort_oran": 1.0983727581242289
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7485408249219722,
+  "rho_akicilik": 0.5889537483559415,
+  "mutlak_yuzde_hata": 0.22953965805436394,
+  "ort_oran": 1.053005063890358
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.733053766948851,
+  "rho_akicilik": 0.5803541023789873,
+  "mutlak_yuzde_hata": 0.22913663607634197,
+  "ort_oran": 1.0083435393038336
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7946133049232258,
+  "rho_akicilik": 0.7002339791367499,
+  "mutlak_yuzde_hata": 0.43711343378843376,
+  "ort_oran": 1.4128469835719835
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7840049453963108,
+  "rho_akicilik": 0.6684640267961522,
+  "mutlak_yuzde_hata": 0.34447191142191136,
+  "ort_oran": 1.2954553724053726
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7888129233090352,
+  "rho_akicilik": 0.6498135248690465,
+  "mutlak_yuzde_hata": 0.28405401787754725,
+  "ort_oran": 1.2008384785149493
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7784271423845113,
+  "rho_akicilik": 0.6305703840634043,
+  "mutlak_yuzde_hata": 0.2508404286889581,
+  "ort_oran": 1.1070997422512128
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7953520861754231,
+  "rho_akicilik": 0.6951893400139157,
+  "mutlak_yuzde_hata": 0.33734319373437016,
+  "ort_oran": 1.2958359493447729
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.793886242982452,
+  "rho_akicilik": 0.671983538924342,
+  "mutlak_yuzde_hata": 0.26858568620921563,
+  "ort_oran": 1.1924344159108866
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.8009373827150229,
+  "rho_akicilik": 0.6674564537825137,
+  "mutlak_yuzde_hata": 0.2348506553903613,
+  "ort_oran": 1.1245940443543385
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7754990331865099,
+  "rho_akicilik": 0.6249028024835728,
+  "mutlak_yuzde_hata": 0.22527039676010263,
+  "ort_oran": 1.0519886885989829
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.743273940220539,
+  "rho_akicilik": 0.6482157471101455,
+  "mutlak_yuzde_hata": 0.2652456040691335,
+  "ort_oran": 1.1627937565702273
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7442923638009618,
+  "rho_akicilik": 0.6204493737925006,
+  "mutlak_yuzde_hata": 0.2379781723178782,
+  "ort_oran": 1.08702493568523
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7481103690634945,
+  "rho_akicilik": 0.6027623529100907,
+  "mutlak_yuzde_hata": 0.2277915264474088,
+  "ort_oran": 1.0393459804900982
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7377255539374804,
+  "rho_akicilik": 0.5911129773712782,
+  "mutlak_yuzde_hata": 0.22630114460702697,
+  "ort_oran": 0.9892608045549222
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7223556557490024,
+  "rho_akicilik": 0.6198476884107922,
+  "mutlak_yuzde_hata": 0.23646638410609,
+  "ort_oran": 1.0818942552545496
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7188405733796365,
+  "rho_akicilik": 0.5856165649753592,
+  "mutlak_yuzde_hata": 0.22942929146017382,
+  "ort_oran": 1.025723178292296
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7113470546783958,
+  "rho_akicilik": 0.5538869454982579,
+  "mutlak_yuzde_hata": 0.229315936187995,
+  "ort_oran": 0.9876695893975306
+ },
+ {
+  "sessizlik_db": -20,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6915903055878421,
+  "rho_akicilik": 0.5394644039452627,
+  "mutlak_yuzde_hata": 0.2374154394624983,
+  "ort_oran": 0.9467724948254359
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.697870074502824,
+  "rho_akicilik": 0.6629169077734463,
+  "mutlak_yuzde_hata": 2.5282765071529774,
+  "ort_oran": 3.5282765071529774
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6724277421976312,
+  "rho_akicilik": 0.6145551159654419,
+  "mutlak_yuzde_hata": 2.2118637884990826,
+  "ort_oran": 3.2118637884990826
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6507557308353761,
+  "rho_akicilik": 0.5800114399080927,
+  "mutlak_yuzde_hata": 1.9404039303833425,
+  "ort_oran": 2.9404039303833422
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6419095219962961,
+  "rho_akicilik": 0.5566155540771751,
+  "mutlak_yuzde_hata": 1.6116828640313934,
+  "ort_oran": 2.611682864031393
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7241306084911435,
+  "rho_akicilik": 0.6801194341931616,
+  "mutlak_yuzde_hata": 1.9299274646921707,
+  "ort_oran": 2.9299274646921707
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6888727660780468,
+  "rho_akicilik": 0.6327259310481695,
+  "mutlak_yuzde_hata": 1.6828477716727717,
+  "ort_oran": 2.6828477716727717
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6774934373237571,
+  "rho_akicilik": 0.6108438194318601,
+  "mutlak_yuzde_hata": 1.4938623665550135,
+  "ort_oran": 2.493290937983585
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6469678739736515,
+  "rho_akicilik": 0.5640207437480034,
+  "mutlak_yuzde_hata": 1.2624344820212465,
+  "ort_oran": 2.2589630534498184
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.740973764190204,
+  "rho_akicilik": 0.6863940994006027,
+  "mutlak_yuzde_hata": 1.199786198931787,
+  "ort_oran": 2.199286198931787
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7143225477963533,
+  "rho_akicilik": 0.6407129605305399,
+  "mutlak_yuzde_hata": 1.027668324322736,
+  "ort_oran": 2.026025467179879
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6989339766954515,
+  "rho_akicilik": 0.6134217831847631,
+  "mutlak_yuzde_hata": 0.9075664598473422,
+  "ort_oran": 1.9024852188661012
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6857836230855253,
+  "rho_akicilik": 0.5750406590848242,
+  "mutlak_yuzde_hata": 0.7877995093142152,
+  "ort_oran": 1.7765041824188883
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7749653466512386,
+  "rho_akicilik": 0.6941443616746212,
+  "mutlak_yuzde_hata": 0.8277612289671114,
+  "ort_oran": 1.8272612289671115
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7510806287824728,
+  "rho_akicilik": 0.6484275364689334,
+  "mutlak_yuzde_hata": 0.6991187983585041,
+  "ort_oran": 1.6953623048520108
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7391861101227212,
+  "rho_akicilik": 0.6180970289059254,
+  "mutlak_yuzde_hata": 0.6146684518096284,
+  "ort_oran": 1.6028272374684138
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7263822434174967,
+  "rho_akicilik": 0.5971226176413705,
+  "mutlak_yuzde_hata": 0.5441358261020025,
+  "ort_oran": 1.518638806454983
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7117489600506666,
+  "rho_akicilik": 0.6758017748430302,
+  "mutlak_yuzde_hata": 1.825316514041514,
+  "ort_oran": 2.825316514041514
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.685436248744137,
+  "rho_akicilik": 0.6283217112016811,
+  "mutlak_yuzde_hata": 1.5617770313020312,
+  "ort_oran": 2.5617770313020314
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6714850446102963,
+  "rho_akicilik": 0.5966666144582561,
+  "mutlak_yuzde_hata": 1.3371143462746404,
+  "ort_oran": 2.3350762510365453
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6653101742771929,
+  "rho_akicilik": 0.5766739686255765,
+  "mutlak_yuzde_hata": 1.0789790774584895,
+  "ort_oran": 2.073326896306308
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7527185599489038,
+  "rho_akicilik": 0.69751648129184,
+  "mutlak_yuzde_hata": 1.3623224940092586,
+  "ort_oran": 2.3618224940092585
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7301774046223739,
+  "rho_akicilik": 0.6588855466025019,
+  "mutlak_yuzde_hata": 1.1536302845846962,
+  "ort_oran": 2.1531302845846962
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7223658582116669,
+  "rho_akicilik": 0.6422189071985294,
+  "mutlak_yuzde_hata": 0.9982367911500264,
+  "ort_oran": 1.9959272673405026
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.693598483304574,
+  "rho_akicilik": 0.5891113141166997,
+  "mutlak_yuzde_hata": 0.8255991921477216,
+  "ort_oran": 1.8140397238382533
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7690902165351661,
+  "rho_akicilik": 0.7031081422421046,
+  "mutlak_yuzde_hata": 0.8431060028207087,
+  "ort_oran": 1.8394472726619786
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.756897574509523,
+  "rho_akicilik": 0.6683386378361066,
+  "mutlak_yuzde_hata": 0.7028011984747279,
+  "ort_oran": 1.6961778773514067
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7472355570215469,
+  "rho_akicilik": 0.6492543241434546,
+  "mutlak_yuzde_hata": 0.60964705017205,
+  "ort_oran": 1.5948610861360861
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7376467107656689,
+  "rho_akicilik": 0.6210228637938457,
+  "mutlak_yuzde_hata": 0.5256574370074371,
+  "ort_oran": 1.49455313020313
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7963702922034491,
+  "rho_akicilik": 0.7041280861072485,
+  "mutlak_yuzde_hata": 0.584990299080005,
+  "ort_oran": 1.5806649022546082
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.777920856530494,
+  "rho_akicilik": 0.66391667887373,
+  "mutlak_yuzde_hata": 0.48177940915293854,
+  "ort_oran": 1.4659625371360667
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7737347233365124,
+  "rho_akicilik": 0.6363450776420745,
+  "mutlak_yuzde_hata": 0.41671523199023197,
+  "ort_oran": 1.3869817488067488
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7663301877633991,
+  "rho_akicilik": 0.6221072550065454,
+  "mutlak_yuzde_hata": 0.3656110334110334,
+  "ort_oran": 1.3166243867243865
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7362745292436653,
+  "rho_akicilik": 0.6976224269407227,
+  "mutlak_yuzde_hata": 1.3789629951747597,
+  "ort_oran": 2.3778915666033313
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7147935451176186,
+  "rho_akicilik": 0.6519347129146008,
+  "mutlak_yuzde_hata": 1.163754323291088,
+  "ort_oran": 2.162682894719659
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7041207963570181,
+  "rho_akicilik": 0.626446693814423,
+  "mutlak_yuzde_hata": 0.9777623897344485,
+  "ort_oran": 1.972651134323193
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6973454436878168,
+  "rho_akicilik": 0.6024103572775783,
+  "mutlak_yuzde_hata": 0.7799285813859345,
+  "ort_oran": 1.7634508147081676
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7760616684813686,
+  "rho_akicilik": 0.7131501919423562,
+  "mutlak_yuzde_hata": 1.0152097459729814,
+  "ort_oran": 2.0141383174015526
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7573603701312157,
+  "rho_akicilik": 0.6787484781308741,
+  "mutlak_yuzde_hata": 0.8361043774852598,
+  "ort_oran": 1.833072631453514
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7551949569605116,
+  "rho_akicilik": 0.6669661508395872,
+  "mutlak_yuzde_hata": 0.7103486435133495,
+  "ort_oran": 1.7010343133990191
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7263871338406065,
+  "rho_akicilik": 0.6173879668668626,
+  "mutlak_yuzde_hata": 0.5837762975586506,
+  "ort_oran": 1.553541632223985
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7962452260265752,
+  "rho_akicilik": 0.7132010492007015,
+  "mutlak_yuzde_hata": 0.6396281390178449,
+  "ort_oran": 1.6346249644146704
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7881021820511386,
+  "rho_akicilik": 0.6861308662771843,
+  "mutlak_yuzde_hata": 0.5170161363146657,
+  "ort_oran": 1.5053843292328588
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7808812273322233,
+  "rho_akicilik": 0.6675233842423337,
+  "mutlak_yuzde_hata": 0.4404601842601843,
+  "ort_oran": 1.4170625596625597
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7724804270300115,
+  "rho_akicilik": 0.6430744099872558,
+  "mutlak_yuzde_hata": 0.378917007992008,
+  "ort_oran": 1.330880117105117
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7954319077664705,
+  "rho_akicilik": 0.7009740416336553,
+  "mutlak_yuzde_hata": 0.43811421797157096,
+  "ort_oran": 1.4242751847825375
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7868175821302141,
+  "rho_akicilik": 0.6650111035324957,
+  "mutlak_yuzde_hata": 0.35724283853401495,
+  "ort_oran": 1.322480800571977
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7873723468387969,
+  "rho_akicilik": 0.6411436040152342,
+  "mutlak_yuzde_hata": 0.31032678318413615,
+  "ort_oran": 1.2545757698184168
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7865057542188403,
+  "rho_akicilik": 0.6361571897683231,
+  "mutlak_yuzde_hata": 0.2757187828511358,
+  "ort_oran": 1.1906430331106803
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7607297680907551,
+  "rho_akicilik": 0.7073464911487034,
+  "mutlak_yuzde_hata": 1.0700536695330813,
+  "ort_oran": 2.0689822409616525
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7481140987742753,
+  "rho_akicilik": 0.6784360388257582,
+  "mutlak_yuzde_hata": 0.8828113257657375,
+  "ort_oran": 1.8801843416387534
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7436694015595349,
+  "rho_akicilik": 0.6571881302600233,
+  "mutlak_yuzde_hata": 0.7247212625609684,
+  "ort_oran": 1.7144909595306654
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7281298867495783,
+  "rho_akicilik": 0.6247412346008336,
+  "mutlak_yuzde_hata": 0.574103258669435,
+  "ort_oran": 1.5430856041017804
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7954065242733009,
+  "rho_akicilik": 0.7202619862484151,
+  "mutlak_yuzde_hata": 0.7930463430360488,
+  "ort_oran": 1.791289200178906
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7825972339819666,
+  "rho_akicilik": 0.6911510809572328,
+  "mutlak_yuzde_hata": 0.6381530097353627,
+  "ort_oran": 1.6305085652909184
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7860152588684165,
+  "rho_akicilik": 0.6860758077521023,
+  "mutlak_yuzde_hata": 0.5313215570377335,
+  "ort_oran": 1.5144497788159552
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7650339572278768,
+  "rho_akicilik": 0.6430177625857408,
+  "mutlak_yuzde_hata": 0.43597189477189474,
+  "ort_oran": 1.3889039516039516
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7961776155358938,
+  "rho_akicilik": 0.7011038503541825,
+  "mutlak_yuzde_hata": 0.4935388849712378,
+  "ort_oran": 1.4811753929077458
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.794908602665743,
+  "rho_akicilik": 0.6763639394061816,
+  "mutlak_yuzde_hata": 0.3907106929018694,
+  "ort_oran": 1.3650145557057323
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7912474083954322,
+  "rho_akicilik": 0.6574434352044006,
+  "mutlak_yuzde_hata": 0.33503990339725637,
+  "ort_oran": 1.287386004028651
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7845110470513232,
+  "rho_akicilik": 0.638374006134045,
+  "mutlak_yuzde_hata": 0.29132608665843956,
+  "ort_oran": 1.2101981002657474
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7995483438614902,
+  "rho_akicilik": 0.687362765752555,
+  "mutlak_yuzde_hata": 0.3503016733266734,
+  "ort_oran": 1.3196893356643355
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7891402156742281,
+  "rho_akicilik": 0.6505940450412081,
+  "mutlak_yuzde_hata": 0.2923208549620314,
+  "ort_oran": 1.230205485364309
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.780400833193888,
+  "rho_akicilik": 0.6145931517713003,
+  "mutlak_yuzde_hata": 0.26117944522797465,
+  "ort_oran": 1.167734840486311
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7736141271114452,
+  "rho_akicilik": 0.6063120107040548,
+  "mutlak_yuzde_hata": 0.2400313294548589,
+  "ort_oran": 1.110274542451013
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7896529621606996,
+  "rho_akicilik": 0.7201081853381218,
+  "mutlak_yuzde_hata": 0.6915144332791392,
+  "ort_oran": 1.6886096713743772
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7814233183661841,
+  "rho_akicilik": 0.6951896976769896,
+  "mutlak_yuzde_hata": 0.5491333976481034,
+  "ort_oran": 1.5356823153970214
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7847943957912882,
+  "rho_akicilik": 0.6766008264004704,
+  "mutlak_yuzde_hata": 0.4354983793983794,
+  "ort_oran": 1.404565911865912
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7743819689392591,
+  "rho_akicilik": 0.6481880826723854,
+  "mutlak_yuzde_hata": 0.3504846772508537,
+  "ort_oran": 1.278813069446893
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7902023669202937,
+  "rho_akicilik": 0.6934172495559986,
+  "mutlak_yuzde_hata": 0.523144149151502,
+  "ort_oran": 1.5109344810418337
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7837522526646438,
+  "rho_akicilik": 0.669126226358833,
+  "mutlak_yuzde_hata": 0.40486376956376957,
+  "ort_oran": 1.3750843600843603
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7923275565783557,
+  "rho_akicilik": 0.6703696190204066,
+  "mutlak_yuzde_hata": 0.3344019710681475,
+  "ort_oran": 1.2814037565375802
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7741684108462471,
+  "rho_akicilik": 0.6292468022518953,
+  "mutlak_yuzde_hata": 0.28376664609899904,
+  "ort_oran": 1.1817600161276631
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7742926849206571,
+  "rho_akicilik": 0.6669448606089754,
+  "mutlak_yuzde_hata": 0.34158581777699426,
+  "ort_oran": 1.295953265362089
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7829201251755031,
+  "rho_akicilik": 0.6423678182727951,
+  "mutlak_yuzde_hata": 0.275122518004871,
+  "ort_oran": 1.198449731967379
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7817944638898437,
+  "rho_akicilik": 0.6244373422490679,
+  "mutlak_yuzde_hata": 0.24920778159748747,
+  "ort_oran": 1.1370104224207167
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7689079585267152,
+  "rho_akicilik": 0.6057138448747877,
+  "mutlak_yuzde_hata": 0.23341483842954433,
+  "ort_oran": 1.074702843888138
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7556722272155958,
+  "rho_akicilik": 0.6460363438065323,
+  "mutlak_yuzde_hata": 0.27789989895725187,
+  "ort_oran": 1.1848803874230343
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7472149378776497,
+  "rho_akicilik": 0.6120717228266457,
+  "mutlak_yuzde_hata": 0.24755398735251674,
+  "ort_oran": 1.1103034219048922
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.74687501920035,
+  "rho_akicilik": 0.5881631946190645,
+  "mutlak_yuzde_hata": 0.233941606106312,
+  "ort_oran": 1.0595181230534172
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7310845316073458,
+  "rho_akicilik": 0.5804225509411337,
+  "mutlak_yuzde_hata": 0.23115424069394658,
+  "ort_oran": 1.0124722550325491
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7797315939019255,
+  "rho_akicilik": 0.690367337330414,
+  "mutlak_yuzde_hata": 0.4845398776060541,
+  "ort_oran": 1.4625512051673817
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7714604821519816,
+  "rho_akicilik": 0.6598118221490146,
+  "mutlak_yuzde_hata": 0.37905771254888904,
+  "ort_oran": 1.3355794130705894
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7791406318004798,
+  "rho_akicilik": 0.6445364010779665,
+  "mutlak_yuzde_hata": 0.3060957003780533,
+  "ort_oran": 1.2294060756237226
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7687892383234829,
+  "rho_akicilik": 0.6270110661404359,
+  "mutlak_yuzde_hata": 0.2638294840780135,
+  "ort_oran": 1.127047816399287
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7889976089526993,
+  "rho_akicilik": 0.6897500809546672,
+  "mutlak_yuzde_hata": 0.3670153382565147,
+  "ort_oran": 1.3309207922796158
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7873387648311658,
+  "rho_akicilik": 0.6683521708964081,
+  "mutlak_yuzde_hata": 0.28684256266609204,
+  "ort_oran": 1.2170596906361613
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7944343459388957,
+  "rho_akicilik": 0.6656204184515152,
+  "mutlak_yuzde_hata": 0.24710644959615546,
+  "ort_oran": 1.1435023638126578
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7706530299145815,
+  "rho_akicilik": 0.6225574263276354,
+  "mutlak_yuzde_hata": 0.23150777049747637,
+  "ort_oran": 1.064558096968391
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7411101838486229,
+  "rho_akicilik": 0.647115375602846,
+  "mutlak_yuzde_hata": 0.2793584190319484,
+  "ort_oran": 1.1812860809125516
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7396084816201635,
+  "rho_akicilik": 0.6172716826864597,
+  "mutlak_yuzde_hata": 0.24728706897677483,
+  "ort_oran": 1.0998800083903024
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7494115794526177,
+  "rho_akicilik": 0.6042734687429994,
+  "mutlak_yuzde_hata": 0.23255848171436402,
+  "ort_oran": 1.047309905454023
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7417771053119637,
+  "rho_akicilik": 0.5963933170864729,
+  "mutlak_yuzde_hata": 0.22766066841655078,
+  "ort_oran": 0.9942617425058601
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7161932700058014,
+  "rho_akicilik": 0.6178606923556444,
+  "mutlak_yuzde_hata": 0.245976485116191,
+  "ort_oran": 1.0954616434219375
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.713118391127423,
+  "rho_akicilik": 0.5829615893462308,
+  "mutlak_yuzde_hata": 0.23463679506767737,
+  "ort_oran": 1.0351879690570869
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7099797106421846,
+  "rho_akicilik": 0.5534552165825377,
+  "mutlak_yuzde_hata": 0.231221708193767,
+  "ort_oran": 0.99255010887805
+ },
+ {
+  "sessizlik_db": -25,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6898823962549002,
+  "rho_akicilik": 0.5404258663352906,
+  "mutlak_yuzde_hata": 0.23804797914503797,
+  "ort_oran": 0.9494353375382787
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.6605684908107412,
+  "rho_akicilik": 0.6275770895383042,
+  "mutlak_yuzde_hata": 2.757160276977924,
+  "ort_oran": 3.757160276977924
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6329638948505888,
+  "rho_akicilik": 0.575634931321821,
+  "mutlak_yuzde_hata": 2.406997397373868,
+  "ort_oran": 3.406997397373868
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6140650004134608,
+  "rho_akicilik": 0.5434970631134746,
+  "mutlak_yuzde_hata": 2.0935229926935808,
+  "ort_oran": 3.0935229926935808
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6087251265195041,
+  "rho_akicilik": 0.5230050572530538,
+  "mutlak_yuzde_hata": 1.7118688280673573,
+  "ort_oran": 2.7118688280673577
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7052516231447118,
+  "rho_akicilik": 0.6614583863462268,
+  "mutlak_yuzde_hata": 2.0837181442740267,
+  "ort_oran": 3.0837181442740267
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6705156224804664,
+  "rho_akicilik": 0.6137499803805957,
+  "mutlak_yuzde_hata": 1.8124756640418405,
+  "ort_oran": 2.8124756640418402
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6585936104650767,
+  "rho_akicilik": 0.5887273891951019,
+  "mutlak_yuzde_hata": 1.5966841039679276,
+  "ort_oran": 2.5966841039679274
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6231378616775597,
+  "rho_akicilik": 0.5419044163640188,
+  "mutlak_yuzde_hata": 1.3299541900909548,
+  "ort_oran": 2.326882761519526
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7276815732813481,
+  "rho_akicilik": 0.6752484801699685,
+  "mutlak_yuzde_hata": 1.2697863246230892,
+  "ort_oran": 2.2692863246230894
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6999833726418423,
+  "rho_akicilik": 0.6286387789183036,
+  "mutlak_yuzde_hata": 1.0890224959680843,
+  "ort_oran": 2.0873796388252273
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6837894360345764,
+  "rho_akicilik": 0.6003313753571778,
+  "mutlak_yuzde_hata": 0.9554362159082747,
+  "ort_oran": 1.9507549749270336
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6698140330097415,
+  "rho_akicilik": 0.5607347038417627,
+  "mutlak_yuzde_hata": 0.8212517182164241,
+  "ort_oran": 1.8112200276847337
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7652337112637704,
+  "rho_akicilik": 0.6821096541481143,
+  "mutlak_yuzde_hata": 0.8645104500075088,
+  "ort_oran": 1.864010450007509
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7408264562484909,
+  "rho_akicilik": 0.6349342076070154,
+  "mutlak_yuzde_hata": 0.7307776431085256,
+  "ort_oran": 1.727021149602032
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7269076924044807,
+  "rho_akicilik": 0.6048112804881095,
+  "mutlak_yuzde_hata": 0.6390127943951472,
+  "ort_oran": 1.6271715800539328
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7140375653049,
+  "rho_akicilik": 0.5848985239661872,
+  "mutlak_yuzde_hata": 0.5625918867080631,
+  "ort_oran": 1.5370948670610436
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.6800920177805,
+  "rho_akicilik": 0.6455400306143118,
+  "mutlak_yuzde_hata": 1.9939764319014321,
+  "ort_oran": 2.9939764319014315
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.651744838284152,
+  "rho_akicilik": 0.5936054328422417,
+  "mutlak_yuzde_hata": 1.7096126179376179,
+  "ort_oran": 2.709612617937618
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.636675514830308,
+  "rho_akicilik": 0.5627363161458239,
+  "mutlak_yuzde_hata": 1.4514776662879603,
+  "ort_oran": 2.450810999621294
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6300648202754565,
+  "rho_akicilik": 0.5398203535564666,
+  "mutlak_yuzde_hata": 1.1558271627065744,
+  "ort_oran": 2.1514022542816655
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7384077986540076,
+  "rho_akicilik": 0.6824891182538553,
+  "mutlak_yuzde_hata": 1.4653795128074538,
+  "ort_oran": 2.4648795128074545
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7123453032790733,
+  "rho_akicilik": 0.6437660713666845,
+  "mutlak_yuzde_hata": 1.2417198985654867,
+  "ort_oran": 2.241219898565487
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7024462532593283,
+  "rho_akicilik": 0.6245632257100605,
+  "mutlak_yuzde_hata": 1.071319745124157,
+  "ort_oran": 2.069010221314633
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6718402266804738,
+  "rho_akicilik": 0.5688108362269481,
+  "mutlak_yuzde_hata": 0.8753224910710206,
+  "ort_oran": 1.8645630227615522
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7587434574505494,
+  "rho_akicilik": 0.6926079882559593,
+  "mutlak_yuzde_hata": 0.8885815808374632,
+  "ort_oran": 1.884922850678733
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7467935814778905,
+  "rho_akicilik": 0.6583429533106453,
+  "mutlak_yuzde_hata": 0.7417832033979092,
+  "ort_oran": 1.7351598822745882
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7354141230447421,
+  "rho_akicilik": 0.6375097857205538,
+  "mutlak_yuzde_hata": 0.6391527203188966,
+  "ort_oran": 1.6243667562829327
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7252157411337383,
+  "rho_akicilik": 0.6090067660448776,
+  "mutlak_yuzde_hata": 0.5476748251748251,
+  "ort_oran": 1.5170705183705184
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7873584624146338,
+  "rho_akicilik": 0.6943628715276862,
+  "mutlak_yuzde_hata": 0.6101527532924591,
+  "ort_oran": 1.6064940231337288
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7673523239417747,
+  "rho_akicilik": 0.6486394909104698,
+  "mutlak_yuzde_hata": 0.5027959315194609,
+  "ort_oran": 1.4876457261692557
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7626867939144707,
+  "rho_akicilik": 0.6245593051742159,
+  "mutlak_yuzde_hata": 0.43227280774780774,
+  "ort_oran": 1.4030393245643245
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7555325414339286,
+  "rho_akicilik": 0.6111957532408465,
+  "mutlak_yuzde_hata": 0.37836622821622823,
+  "ort_oran": 1.3298795815295814
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7155368872226926,
+  "rho_akicilik": 0.6780837121301705,
+  "mutlak_yuzde_hata": 1.4984663862281509,
+  "ort_oran": 2.4979663862281507
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.689125573698966,
+  "rho_akicilik": 0.6265602957310796,
+  "mutlak_yuzde_hata": 1.2694136140003787,
+  "ort_oran": 2.2689136140003785
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6751673139637918,
+  "rho_akicilik": 0.5976646971483721,
+  "mutlak_yuzde_hata": 1.0605907780128367,
+  "ort_oran": 2.058357444679504
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6676176113351788,
+  "rho_akicilik": 0.5726870671458553,
+  "mutlak_yuzde_hata": 0.8370328271401801,
+  "ort_oran": 1.8227537617611147
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7712065789075357,
+  "rho_akicilik": 0.7038833206335361,
+  "mutlak_yuzde_hata": 1.0845488049532168,
+  "ort_oran": 2.0840488049532166
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.753460628616194,
+  "rho_akicilik": 0.6710737273563437,
+  "mutlak_yuzde_hata": 0.893970498292557,
+  "ort_oran": 1.8920816094036683
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7459481783594368,
+  "rho_akicilik": 0.6546627873990464,
+  "mutlak_yuzde_hata": 0.7563490855549679,
+  "ort_oran": 1.7498048853107677
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7150237763134073,
+  "rho_akicilik": 0.6030439218515476,
+  "mutlak_yuzde_hata": 0.6135229509053037,
+  "ort_oran": 1.5857311427134955
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7891121977377008,
+  "rho_akicilik": 0.7045900618580454,
+  "mutlak_yuzde_hata": 0.6705796264193322,
+  "ort_oran": 1.6655764518161578
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7835109918952116,
+  "rho_akicilik": 0.6780942372598837,
+  "mutlak_yuzde_hata": 0.5425573340058634,
+  "ort_oran": 1.531496955495485
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7725069658310617,
+  "rho_akicilik": 0.6565260025324872,
+  "mutlak_yuzde_hata": 0.4601409201909202,
+  "ort_oran": 1.4373147241647244
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7625992178779317,
+  "rho_akicilik": 0.6312524341279687,
+  "mutlak_yuzde_hata": 0.39386758519258525,
+  "ort_oran": 1.3464021228771228
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7916153641354742,
+  "rho_akicilik": 0.6944988974361973,
+  "mutlak_yuzde_hata": 0.4553391319464849,
+  "ort_oran": 1.4425667654241183
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7817525764822933,
+  "rho_akicilik": 0.6558195875943928,
+  "mutlak_yuzde_hata": 0.37109471443589087,
+  "ort_oran": 1.3373993431405198
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7820566928794594,
+  "rho_akicilik": 0.6341167157574426,
+  "mutlak_yuzde_hata": 0.32090001550736846,
+  "ort_oran": 1.265549002141649
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7813951850781559,
+  "rho_akicilik": 0.6291678901633931,
+  "mutlak_yuzde_hata": 0.2836007453330983,
+  "ort_oran": 1.1994249955926426
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7454712779769774,
+  "rho_akicilik": 0.6937141736224023,
+  "mutlak_yuzde_hata": 1.155730970010382,
+  "ort_oran": 2.1552309700103813
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7297289513477907,
+  "rho_akicilik": 0.6589535794619076,
+  "mutlak_yuzde_hata": 0.9590873830417947,
+  "ort_oran": 1.957698494152906
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7225380224745404,
+  "rho_akicilik": 0.6360585748762692,
+  "mutlak_yuzde_hata": 0.7836019152416211,
+  "ort_oran": 1.7768811360208419
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7024708118212094,
+  "rho_akicilik": 0.5981836990304624,
+  "mutlak_yuzde_hata": 0.6160267462929228,
+  "ort_oran": 1.586766234582411
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7891175398307836,
+  "rho_akicilik": 0.7118583854487279,
+  "mutlak_yuzde_hata": 0.8399705244102302,
+  "ort_oran": 1.8382133815530874
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7762600811764809,
+  "rho_akicilik": 0.6814392796982004,
+  "mutlak_yuzde_hata": 0.6767147146970676,
+  "ort_oran": 1.6696416988240517
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7767162687533924,
+  "rho_akicilik": 0.6735877750901309,
+  "mutlak_yuzde_hata": 0.5616027924689689,
+  "ort_oran": 1.5460660791822556
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7560225069496536,
+  "rho_akicilik": 0.6309216641486882,
+  "mutlak_yuzde_hata": 0.45467009102009104,
+  "ort_oran": 1.4093735764235764
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7901531172424142,
+  "rho_akicilik": 0.6929787234104835,
+  "mutlak_yuzde_hata": 0.5159083876907405,
+  "ort_oran": 1.5052115622939153
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7895088104836805,
+  "rho_akicilik": 0.6674284558601732,
+  "mutlak_yuzde_hata": 0.40898103922221574,
+  "ort_oran": 1.3849515686927452
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7849889193264584,
+  "rho_akicilik": 0.6490804811582461,
+  "mutlak_yuzde_hata": 0.3487361515935046,
+  "ort_oran": 1.302779221921869
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7760334187096524,
+  "rho_akicilik": 0.6296020842291847,
+  "mutlak_yuzde_hata": 0.30288106501341794,
+  "ort_oran": 1.2225167149843619
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7937626344884151,
+  "rho_akicilik": 0.6817708072899975,
+  "mutlak_yuzde_hata": 0.3627215367965368,
+  "ort_oran": 1.3336758658008656
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7821690661177865,
+  "rho_akicilik": 0.6412768542210346,
+  "mutlak_yuzde_hata": 0.30256060965178616,
+  "ort_oran": 1.2420119067207303
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.774444557086384,
+  "rho_akicilik": 0.606104893749655,
+  "mutlak_yuzde_hata": 0.26832237452090396,
+  "ort_oran": 1.1761111031125737
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7693612937358798,
+  "rho_akicilik": 0.5995964192443387,
+  "mutlak_yuzde_hata": 0.24559965557318497,
+  "ort_oran": 1.1170762019026725
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.779766508522919,
+  "rho_akicilik": 0.7111916045870355,
+  "mutlak_yuzde_hata": 0.7345861893008951,
+  "ort_oran": 1.7321814273961331
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7704164244881807,
+  "rho_akicilik": 0.681744593986792,
+  "mutlak_yuzde_hata": 0.5849560472207531,
+  "ort_oran": 1.5733382983030042
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7706221371928382,
+  "rho_akicilik": 0.6592866853041638,
+  "mutlak_yuzde_hata": 0.46282656232656233,
+  "ort_oran": 1.4337607614607615
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7585372987013939,
+  "rho_akicilik": 0.6317488617841405,
+  "mutlak_yuzde_hata": 0.3682730832892598,
+  "ort_oran": 1.2985984451822687
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7856413335601612,
+  "rho_akicilik": 0.6875060966023148,
+  "mutlak_yuzde_hata": 0.5486863513937043,
+  "ort_oran": 1.537376683284036
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7800497620768632,
+  "rho_akicilik": 0.6623778394626659,
+  "mutlak_yuzde_hata": 0.42417836607836606,
+  "ort_oran": 1.3959656232656235
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7856713184124919,
+  "rho_akicilik": 0.6621345473528996,
+  "mutlak_yuzde_hata": 0.3502695978857744,
+  "ort_oran": 1.2981713833552069
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7668837448654083,
+  "rho_akicilik": 0.6210299075282366,
+  "mutlak_yuzde_hata": 0.29579788708024,
+  "ort_oran": 1.1941912571089042
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7687240869258473,
+  "rho_akicilik": 0.659613537115886,
+  "mutlak_yuzde_hata": 0.3531669366581131,
+  "ort_oran": 1.3096010509098743
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7776368295738907,
+  "rho_akicilik": 0.6345210568568651,
+  "mutlak_yuzde_hata": 0.28294401872637165,
+  "ort_oran": 1.2092729642906113
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7774989054694165,
+  "rho_akicilik": 0.61692247348797,
+  "mutlak_yuzde_hata": 0.25366254350224937,
+  "ort_oran": 1.1450383444986387
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7639876552352936,
+  "rho_akicilik": 0.5988805135121671,
+  "mutlak_yuzde_hata": 0.23756087017557606,
+  "ort_oran": 1.0817950516803458
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7500590286421176,
+  "rho_akicilik": 0.6408673847350008,
+  "mutlak_yuzde_hata": 0.2844942934516464,
+  "ort_oran": 1.1937081152507623
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7407764833537545,
+  "rho_akicilik": 0.6041756606377496,
+  "mutlak_yuzde_hata": 0.25181351116204054,
+  "ort_oran": 1.1173677076191784
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7426747667930801,
+  "rho_akicilik": 0.5823614771370033,
+  "mutlak_yuzde_hata": 0.2369265267412326,
+  "ort_oran": 1.0646411389264332
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7287271546812131,
+  "rho_akicilik": 0.5761120644311378,
+  "mutlak_yuzde_hata": 0.23350265339235926,
+  "ort_oran": 1.0163873343976286
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7732350238916166,
+  "rho_akicilik": 0.6809777439098748,
+  "mutlak_yuzde_hata": 0.5065717623879388,
+  "ort_oran": 1.4870497566159329
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7652336461452002,
+  "rho_akicilik": 0.6498027760890288,
+  "mutlak_yuzde_hata": 0.39509513068630714,
+  "ort_oran": 1.3560993708905476
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7706967929302474,
+  "rho_akicilik": 0.6329817092492105,
+  "mutlak_yuzde_hata": 0.3181530097353626,
+  "ort_oran": 1.2454125913302383
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7595701429853794,
+  "rho_akicilik": 0.6181264222247239,
+  "mutlak_yuzde_hata": 0.273588308586838,
+  "ort_oran": 1.138651085352556
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7845960526047985,
+  "rho_akicilik": 0.685034074405563,
+  "mutlak_yuzde_hata": 0.38060056969174616,
+  "ort_oran": 1.3461393570481806
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7840770317683633,
+  "rho_akicilik": 0.6644511551005058,
+  "mutlak_yuzde_hata": 0.29467943135296076,
+  "ort_oran": 1.2278790990055695
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.79130832185216,
+  "rho_akicilik": 0.6626530744697015,
+  "mutlak_yuzde_hata": 0.2519567381964441,
+  "ort_oran": 1.1519066206669148
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7663967781679755,
+  "rho_akicilik": 0.6185142010278606,
+  "mutlak_yuzde_hata": 0.2352913924310983,
+  "ort_oran": 1.0713687030289971
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7366090045925879,
+  "rho_akicilik": 0.6420906551988841,
+  "mutlak_yuzde_hata": 0.28598463170816113,
+  "ort_oran": 1.189812293588764
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7355570103459798,
+  "rho_akicilik": 0.6121466309822795,
+  "mutlak_yuzde_hata": 0.25107841096811684,
+  "ort_oran": 1.1064761122864066
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7467284212802756,
+  "rho_akicilik": 0.6003968992740385,
+  "mutlak_yuzde_hata": 0.23505299830888066,
+  "ort_oran": 1.051942517286635
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7388887019538105,
+  "rho_akicilik": 0.5926131164468019,
+  "mutlak_yuzde_hata": 0.23024089929678163,
+  "ort_oran": 0.9984086400527578
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7135823141377375,
+  "rho_akicilik": 0.6158931384431632,
+  "mutlak_yuzde_hata": 0.24884461698432286,
+  "ort_oran": 1.099396441956736
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7109915874870844,
+  "rho_akicilik": 0.5804649734855067,
+  "mutlak_yuzde_hata": 0.23593520776609012,
+  "ort_oran": 1.0381244769935947
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7098406940479642,
+  "rho_akicilik": 0.5532524321996038,
+  "mutlak_yuzde_hata": 0.23144551771757654,
+  "ort_oran": 0.9937453469732882
+ },
+ {
+  "sessizlik_db": -30,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6896816579584539,
+  "rho_akicilik": 0.5402657950714317,
+  "mutlak_yuzde_hata": 0.23855750295456177,
+  "ort_oran": 0.9503448613478026
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.6455091533749634,
+  "rho_akicilik": 0.603035400143982,
+  "mutlak_yuzde_hata": 2.8955416567093035,
+  "ort_oran": 3.895541656709304
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6121978007298993,
+  "rho_akicilik": 0.5465719425742498,
+  "mutlak_yuzde_hata": 2.5225687759952464,
+  "ort_oran": 3.5225687759952464
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.5961335802864225,
+  "rho_akicilik": 0.5178366018475845,
+  "mutlak_yuzde_hata": 2.182838627059215,
+  "ort_oran": 3.182838627059215
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.5969179795780662,
+  "rho_akicilik": 0.507077071690811,
+  "mutlak_yuzde_hata": 1.7617818261803557,
+  "ort_oran": 2.7617818261803557
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.694736311072831,
+  "rho_akicilik": 0.6421735443496144,
+  "mutlak_yuzde_hata": 2.1671114898173722,
+  "ort_oran": 3.167111489817372
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6562942339156148,
+  "rho_akicilik": 0.5908575834250974,
+  "mutlak_yuzde_hata": 1.8821080927242693,
+  "ort_oran": 2.8821080927242693
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6471423937021548,
+  "rho_akicilik": 0.5699665910692853,
+  "mutlak_yuzde_hata": 1.65079250667633,
+  "ort_oran": 2.6507925066763303
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6115890502273643,
+  "rho_akicilik": 0.5264945399949812,
+  "mutlak_yuzde_hata": 1.3581407146774795,
+  "ort_oran": 2.3554692861060507
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7180290522192107,
+  "rho_akicilik": 0.6619997359699645,
+  "mutlak_yuzde_hata": 1.3079094070961717,
+  "ort_oran": 2.3074094070961717
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6891024141041046,
+  "rho_akicilik": 0.6141048210148207,
+  "mutlak_yuzde_hata": 1.1201493801949682,
+  "ort_oran": 2.1185065230521114
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.673579443981427,
+  "rho_akicilik": 0.5870596783457641,
+  "mutlak_yuzde_hata": 0.9809954233674822,
+  "ort_oran": 1.9763141823862411
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6605788485671351,
+  "rho_akicilik": 0.548300942956291,
+  "mutlak_yuzde_hata": 0.8379861060508119,
+  "ort_oran": 1.8279544155191214
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7601642835961517,
+  "rho_akicilik": 0.6740067153577148,
+  "mutlak_yuzde_hata": 0.8817300248770836,
+  "ort_oran": 1.8812300248770837
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7337370812763782,
+  "rho_akicilik": 0.6237995709970303,
+  "mutlak_yuzde_hata": 0.7455487331296154,
+  "ort_oran": 1.741792239623122
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.721462025362061,
+  "rho_akicilik": 0.5957087832375527,
+  "mutlak_yuzde_hata": 0.6508171455994985,
+  "ort_oran": 1.6389759312582841
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 0.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7106658267862388,
+  "rho_akicilik": 0.5795100827637457,
+  "mutlak_yuzde_hata": 0.569387435603612,
+  "ort_oran": 1.5438904159565925
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.6654449757437275,
+  "rho_akicilik": 0.6237762713962263,
+  "mutlak_yuzde_hata": 2.0889250388500384,
+  "ort_oran": 3.0889250388500384
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6332729960048579,
+  "rho_akicilik": 0.5675258619095065,
+  "mutlak_yuzde_hata": 1.7890179625929628,
+  "ort_oran": 2.7890179625929625
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6190403424111445,
+  "rho_akicilik": 0.5381495217062799,
+  "mutlak_yuzde_hata": 1.5149756294359236,
+  "ort_oran": 2.514308962769257
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.620918727304701,
+  "rho_akicilik": 0.5240421436509693,
+  "mutlak_yuzde_hata": 1.1917139758933877,
+  "ort_oran": 2.1875967597761714
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7291415609430498,
+  "rho_akicilik": 0.6668150878445072,
+  "mutlak_yuzde_hata": 1.5210921501700914,
+  "ort_oran": 2.520592150170091
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7012290414554992,
+  "rho_akicilik": 0.6246012763546542,
+  "mutlak_yuzde_hata": 1.286824815870404,
+  "ort_oran": 2.286324815870404
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6903791307382631,
+  "rho_akicilik": 0.6053903310537802,
+  "mutlak_yuzde_hata": 1.108929352183764,
+  "ort_oran": 2.10661982837424
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6609409729854897,
+  "rho_akicilik": 0.5526289639132721,
+  "mutlak_yuzde_hata": 0.8961034878520172,
+  "ort_oran": 1.8860517118502411
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7545634222131121,
+  "rho_akicilik": 0.6856628129908994,
+  "mutlak_yuzde_hata": 0.9109661851220676,
+  "ort_oran": 1.9073074549633375
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7439406017356107,
+  "rho_akicilik": 0.6532415107160557,
+  "mutlak_yuzde_hata": 0.7590463569110628,
+  "ort_oran": 1.7524230357877417
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7325440441462704,
+  "rho_akicilik": 0.6324174973267245,
+  "mutlak_yuzde_hata": 0.6528936516098282,
+  "ort_oran": 1.638107687573864
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7219601169301686,
+  "rho_akicilik": 0.6044901419745123,
+  "mutlak_yuzde_hata": 0.557467920967921,
+  "ort_oran": 1.526863614163614
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7848959390110926,
+  "rho_akicilik": 0.6905567632181349,
+  "mutlak_yuzde_hata": 0.6191865916762975,
+  "ort_oran": 1.6155278615175672
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7642725127822327,
+  "rho_akicilik": 0.6437564254844452,
+  "mutlak_yuzde_hata": 0.51013684061037,
+  "ort_oran": 1.4949866352601646
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7597269107723031,
+  "rho_akicilik": 0.6206262430881321,
+  "mutlak_yuzde_hata": 0.4379938034188034,
+  "ort_oran": 1.4087603202353203
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7533719296043014,
+  "rho_akicilik": 0.6079561461003533,
+  "mutlak_yuzde_hata": 0.3819196914196914,
+  "ort_oran": 1.333433044733045
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7035483813238681,
+  "rho_akicilik": 0.6593286730422435,
+  "mutlak_yuzde_hata": 1.567152561164326,
+  "ort_oran": 2.566652561164326
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.6742343192635144,
+  "rho_akicilik": 0.6042332530383075,
+  "mutlak_yuzde_hata": 1.328341397328162,
+  "ort_oran": 2.327841397328162
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.6599048199198428,
+  "rho_akicilik": 0.5765524612121214,
+  "mutlak_yuzde_hata": 1.1080129114349702,
+  "ort_oran": 2.1057795781016364
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6591104376363668,
+  "rho_akicilik": 0.5579200772018862,
+  "mutlak_yuzde_hata": 0.8630397701971231,
+  "ort_oran": 1.8498320334893865
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7646874882951001,
+  "rho_akicilik": 0.6926075999709118,
+  "mutlak_yuzde_hata": 1.1240630351674468,
+  "ort_oran": 2.123563035167447
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.743416575802943,
+  "rho_akicilik": 0.6561017662733629,
+  "mutlak_yuzde_hata": 0.9261866765587353,
+  "ort_oran": 1.9242977876698464
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7379640225537152,
+  "rho_akicilik": 0.6430043954072402,
+  "mutlak_yuzde_hata": 0.7825233723792547,
+  "ort_oran": 1.7773535311094135
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7071400117462585,
+  "rho_akicilik": 0.5930419740568343,
+  "mutlak_yuzde_hata": 0.6281871589195118,
+  "ort_oran": 1.6014620173943703
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7860143349096659,
+  "rho_akicilik": 0.6987204082542148,
+  "mutlak_yuzde_hata": 0.6842403989801048,
+  "ort_oran": 1.6792372243769302
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7799482314844722,
+  "rho_akicilik": 0.6714603584688399,
+  "mutlak_yuzde_hata": 0.5522712589697882,
+  "ort_oran": 1.5412108804594098
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7691749760706544,
+  "rho_akicilik": 0.6508530888476287,
+  "mutlak_yuzde_hata": 0.4673881784881785,
+  "ort_oran": 1.445228649128649
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7606930413929857,
+  "rho_akicilik": 0.6281894807355421,
+  "mutlak_yuzde_hata": 0.398140096015096,
+  "ort_oran": 1.3517857448107446
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7888544626688607,
+  "rho_akicilik": 0.6905742997669096,
+  "mutlak_yuzde_hata": 0.46016546672281966,
+  "ort_oran": 1.4473931002004534
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7786546429266703,
+  "rho_akicilik": 0.6517435488758171,
+  "mutlak_yuzde_hata": 0.37485993810111456,
+  "ort_oran": 1.341164566805743
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7793870536197363,
+  "rho_akicilik": 0.6307267061076854,
+  "mutlak_yuzde_hata": 0.3237604772678302,
+  "ort_oran": 1.2684094639021108
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 1.5,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.779671294349805,
+  "rho_akicilik": 0.6268492494815028,
+  "mutlak_yuzde_hata": 0.28517549280784577,
+  "ort_oran": 1.2009997430673902
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7372248823838369,
+  "rho_akicilik": 0.6798346997199378,
+  "mutlak_yuzde_hata": 1.202341254170666,
+  "ort_oran": 2.201841254170666
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.720161867105525,
+  "rho_akicilik": 0.6426994744188872,
+  "mutlak_yuzde_hata": 0.9992701780245897,
+  "ort_oran": 1.997881289135701
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7132397946925877,
+  "rho_akicilik": 0.6212127665450746,
+  "mutlak_yuzde_hata": 0.8161076539473598,
+  "ort_oran": 1.8093868747265807
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6963962666895028,
+  "rho_akicilik": 0.586927101851002,
+  "mutlak_yuzde_hata": 0.632952137568314,
+  "ort_oran": 1.604758292524469
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7822208030127431,
+  "rho_akicilik": 0.7021361000095117,
+  "mutlak_yuzde_hata": 0.8651513546910606,
+  "ort_oran": 1.8633942118339177
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7695355849498785,
+  "rho_akicilik": 0.6713398876706752,
+  "mutlak_yuzde_hata": 0.6963555738379267,
+  "ort_oran": 1.6896158912982442
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7713425127690009,
+  "rho_akicilik": 0.6656037470746345,
+  "mutlak_yuzde_hata": 0.5769280227941993,
+  "ort_oran": 1.5630990018151782
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7516015784402396,
+  "rho_akicilik": 0.6247764897632984,
+  "mutlak_yuzde_hata": 0.4633846653346653,
+  "ort_oran": 1.4195992618492619
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7869298568458374,
+  "rho_akicilik": 0.6874837057140737,
+  "mutlak_yuzde_hata": 0.524637392019745,
+  "ort_oran": 1.5143850110673638
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7865452826435336,
+  "rho_akicilik": 0.6627217539509329,
+  "mutlak_yuzde_hata": 0.41491790790908434,
+  "ort_oran": 1.3913328818240585
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.782782528415291,
+  "rho_akicilik": 0.6457447069069085,
+  "mutlak_yuzde_hata": 0.35250938391673686,
+  "ort_oran": 1.307360535053182
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7746045750002286,
+  "rho_akicilik": 0.6273048635962385,
+  "mutlak_yuzde_hata": 0.3054906609730139,
+  "ort_oran": 1.2259343917520387
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7913836565861011,
+  "rho_akicilik": 0.6778836642413211,
+  "mutlak_yuzde_hata": 0.36481129148629143,
+  "ort_oran": 1.3361656204906205
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7801630362070724,
+  "rho_akicilik": 0.6381930895635864,
+  "mutlak_yuzde_hata": 0.3040059198970963,
+  "ort_oran": 1.2438572169660405
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7725413950544382,
+  "rho_akicilik": 0.6031860788059964,
+  "mutlak_yuzde_hata": 0.2691486371471666,
+  "ort_oran": 1.1773373657388364
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 2.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7677594202177893,
+  "rho_akicilik": 0.5970513850361194,
+  "mutlak_yuzde_hata": 0.24642591819944765,
+  "ort_oran": 1.117902464528935
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7714623267191513,
+  "rho_akicilik": 0.7006313862209037,
+  "mutlak_yuzde_hata": 0.7594065078712138,
+  "ort_oran": 1.7570017459664518
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7635727739589454,
+  "rho_akicilik": 0.6725602405708888,
+  "mutlak_yuzde_hata": 0.6055387756034815,
+  "ort_oran": 1.5939210266857327
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.763638981410051,
+  "rho_akicilik": 0.6490484149815964,
+  "mutlak_yuzde_hata": 0.4787164335664335,
+  "ort_oran": 1.450495077145077
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7530429861108094,
+  "rho_akicilik": 0.621954830554204,
+  "mutlak_yuzde_hata": 0.37685247056864707,
+  "ort_oran": 1.3096240085078321
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7808451654928589,
+  "rho_akicilik": 0.6806294352104713,
+  "mutlak_yuzde_hata": 0.561239093096446,
+  "ort_oran": 1.5507072027645556
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7743728541269587,
+  "rho_akicilik": 0.6542208212720733,
+  "mutlak_yuzde_hata": 0.43391119436119435,
+  "ort_oran": 1.4064762293262292
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.781358966364983,
+  "rho_akicilik": 0.6563473789861655,
+  "mutlak_yuzde_hata": 0.35770798172415824,
+  "ort_oran": 1.307454211638035
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7629361186049951,
+  "rho_akicilik": 0.6156162702347833,
+  "mutlak_yuzde_hata": 0.3006408163731693,
+  "ort_oran": 1.2002422672099142
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7651232877597351,
+  "rho_akicilik": 0.6545415986207309,
+  "mutlak_yuzde_hata": 0.3569011357923123,
+  "ort_oran": 1.3137352500440733
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7755880124453678,
+  "rho_akicilik": 0.6317931424323762,
+  "mutlak_yuzde_hata": 0.28515917024152315,
+  "ort_oran": 1.2118881158057628
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7755521966941378,
+  "rho_akicilik": 0.6144509116292862,
+  "mutlak_yuzde_hata": 0.25505547279517865,
+  "ort_oran": 1.1468312737915678
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.762113524044186,
+  "rho_akicilik": 0.5967929036837571,
+  "mutlak_yuzde_hata": 0.23877198128668717,
+  "ort_oran": 1.083006162791457
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7486840416410387,
+  "rho_akicilik": 0.638343951917248,
+  "mutlak_yuzde_hata": 0.2852094449667979,
+  "ort_oran": 1.1948232667659138
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7396241285302113,
+  "rho_akicilik": 0.6024726983171464,
+  "mutlak_yuzde_hata": 0.25232866267719206,
+  "ort_oran": 1.1182828591343297
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7419530722051894,
+  "rho_akicilik": 0.5817428009047136,
+  "mutlak_yuzde_hata": 0.2371083449230508,
+  "ort_oran": 1.0652229571082512
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 3.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7283724786577681,
+  "rho_akicilik": 0.5756583990878505,
+  "mutlak_yuzde_hata": 0.23368447157417746,
+  "ort_oran": 1.0165691525794467
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7664825944548387,
+  "rho_akicilik": 0.6711591525907638,
+  "mutlak_yuzde_hata": 0.5189698143359908,
+  "ort_oran": 1.499447808563985
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7583976521651297,
+  "rho_akicilik": 0.6394379369234209,
+  "mutlak_yuzde_hata": 0.4052342360254125,
+  "ort_oran": 1.3662384762296529
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7626522164712433,
+  "rho_akicilik": 0.620759369990135,
+  "mutlak_yuzde_hata": 0.3258508452331981,
+  "ort_oran": 1.2539548712725181
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.024,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7535853977483211,
+  "rho_akicilik": 0.6074932197642496,
+  "mutlak_yuzde_hata": 0.2782154370139664,
+  "ort_oran": 1.1447893248907954
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.781897177097853,
+  "rho_akicilik": 0.6819102241470785,
+  "mutlak_yuzde_hata": 0.3864484051895816,
+  "ort_oran": 1.3524316369904605
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7816018946387714,
+  "rho_akicilik": 0.6609366665354743,
+  "mutlak_yuzde_hata": 0.2981764010499305,
+  "ort_oran": 1.2322205131469837
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.7878123144415955,
+  "rho_akicilik": 0.658708377404625,
+  "mutlak_yuzde_hata": 0.25489815233785823,
+  "ort_oran": 1.1556924792527734
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.032,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7635495922281286,
+  "rho_akicilik": 0.6150056221734923,
+  "mutlak_yuzde_hata": 0.23763280657251243,
+  "ort_oran": 1.0745545616148555
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.7345038454189939,
+  "rho_akicilik": 0.6386874830367689,
+  "mutlak_yuzde_hata": 0.2873720054455349,
+  "ort_oran": 1.191599667326138
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7346530222208262,
+  "rho_akicilik": 0.6111427789930141,
+  "mutlak_yuzde_hata": 0.25148245137215725,
+  "ort_oran": 1.1072801526904468
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.745949234631923,
+  "rho_akicilik": 0.5996257368555828,
+  "mutlak_yuzde_hata": 0.23523481649069886,
+  "ort_oran": 1.052524335468453
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.048,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.7388887019538105,
+  "rho_akicilik": 0.5926131164468019,
+  "mutlak_yuzde_hata": 0.23024089929678163,
+  "ort_oran": 0.9984086400527578
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.25,
+  "rho_ref_hiz": 0.711779043083278,
+  "rho_akicilik": 0.6131512049921588,
+  "mutlak_yuzde_hata": 0.2493779503176562,
+  "ort_oran": 1.1003297752900694
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.35,
+  "rho_ref_hiz": 0.7094578793316852,
+  "rho_akicilik": 0.5786147437284466,
+  "mutlak_yuzde_hata": 0.23626854109942347,
+  "ort_oran": 1.0388578103269281
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.45,
+  "rho_ref_hiz": 0.709238821953042,
+  "rho_akicilik": 0.5528317681115805,
+  "mutlak_yuzde_hata": 0.23144551771757654,
+  "ort_oran": 0.994145346973288
+ },
+ {
+  "sessizlik_db": -35,
+  "min_cukur_db": 4.0,
+  "pencere_sn": 0.064,
+  "seslilik_esigi": 0.6,
+  "rho_ref_hiz": 0.6896816579584539,
+  "rho_akicilik": 0.5402657950714317,
+  "mutlak_yuzde_hata": 0.23855750295456177,
+  "ort_oran": 0.9503448613478026
+ }
+]
